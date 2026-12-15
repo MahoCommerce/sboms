@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:5dbd7e17-25ff-49d6-bbfd-d9494cbeaf12",
+  "serialNumber": "urn:uuid:0425716c-38a2-4574-80e5-ba2f87b3a054",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-14T18:11:23Z",
+    "timestamp": "2026-12-15T22:23:29Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "197072beb235772c",
+      "bom-ref": "69c5013be29e44bc",
       "type": "file",
       "name": "vscode",
       "version": "main",
@@ -203,12 +203,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/actions/setup-node@v7.1.0?package-id=129494fe965cebc9",
+      "bom-ref": "pkg:github/actions/setup-node@v7.2.0?package-id=19157caa0a4b30fe",
       "type": "library",
       "name": "actions/setup-node",
-      "version": "v7.1.0",
-      "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/actions/setup-node@v7.1.0",
+      "version": "v7.2.0",
+      "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v7.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/actions/setup-node@v7.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -224,23 +224,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v7.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v7.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v7.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v7.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v7.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -249,12 +249,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/actions/setup-node@v7.1.0?package-id=44631a28e28e0c7b",
+      "bom-ref": "pkg:github/actions/setup-node@v7.2.0?package-id=3efcbfa05162d9dc",
       "type": "library",
       "name": "actions/setup-node",
-      "version": "v7.1.0",
-      "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/actions/setup-node@v7.1.0",
+      "version": "v7.2.0",
+      "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v7.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/actions/setup-node@v7.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -270,23 +270,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v7.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v7.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v7.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v7.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v7.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -835,7 +835,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/vscode-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/vscode-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -850,37 +850,37 @@
     {
       "bom-ref": "7561d461b00ff11d",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/vscode-default/.github/workflows/ci.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/vscode-default/.github/workflows/ci.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "22d6fb11da574c31203936c0059aaaef1a691918"
+          "content": "5fa3eda047cee20002adc857294c9105b00a2479"
         },
         {
           "alg": "SHA-256",
-          "content": "76721992bdccb5815eb4d142562cd72ccab152673e6ab1299d9b73a3903a5b6b"
+          "content": "48cabd138f1602cf15ae043768a3fd77778b3faac83838dde5219594d9806a1e"
         }
       ]
     },
     {
       "bom-ref": "cc210d8a1a5f5704",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/vscode-default/.github/workflows/release.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/vscode-default/.github/workflows/release.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "ff6ea180860c9805920703835c9c48562ca0d98c"
+          "content": "833a28001579b9b592fb422b9e660430405a0920"
         },
         {
           "alg": "SHA-256",
-          "content": "ea74a4fb49ff2145fc0aa9562fdd614ce1dd7bf830fa8712dcd3d07dd8dedfa0"
+          "content": "56e6e6d02779afcb9cc5a9ff3d8eefb82fde0b53a922a96f11d14edbceb8c38c"
         }
       ]
     },
     {
       "bom-ref": "fd71c2238fc07657",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/vscode-default/package-lock.json",
+      "name": "/tmp/tmp.xT5EHroUmi/vscode-default/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",

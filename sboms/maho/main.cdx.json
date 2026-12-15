@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:6416baec-1918-4dc7-ab2b-095fd45000ce",
+  "serialNumber": "urn:uuid:94004bb9-3d9e-48fe-9730-f85150399956",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-14T18:10:36Z",
+    "timestamp": "2026-12-15T22:22:35Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "f7b0eb7f53b7a753",
+      "bom-ref": "3ce98f1f4e5b8823",
       "type": "file",
       "name": "maho",
       "version": "main",
@@ -3550,10 +3550,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/mahocommerce/maho-composer-plugin@v5.2.4?package-id=2e589096839e1215",
+      "bom-ref": "pkg:composer/mahocommerce/maho-composer-plugin@v5.2.5?package-id=cb9200feb7faef19",
       "type": "library",
       "name": "mahocommerce/maho-composer-plugin",
-      "version": "v5.2.4",
+      "version": "v5.2.5",
       "licenses": [
         {
           "license": {
@@ -3561,8 +3561,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:mahocommerce\\/maho-composer-plugin:mahocommerce\\/maho-composer-plugin:v5.2.4:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/mahocommerce/maho-composer-plugin@v5.2.4",
+      "cpe": "cpe:2.3:a:mahocommerce\\/maho-composer-plugin:mahocommerce\\/maho-composer-plugin:v5.2.5:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/mahocommerce/maho-composer-plugin@v5.2.5",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -3582,39 +3582,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:mahocommerce\\/maho-composer-plugin:mahocommerce\\/maho_composer_plugin:v5.2.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:mahocommerce\\/maho-composer-plugin:mahocommerce\\/maho_composer_plugin:v5.2.5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:mahocommerce\\/maho_composer_plugin:mahocommerce\\/maho-composer-plugin:v5.2.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:mahocommerce\\/maho_composer_plugin:mahocommerce\\/maho-composer-plugin:v5.2.5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:mahocommerce\\/maho_composer_plugin:mahocommerce\\/maho_composer_plugin:v5.2.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:mahocommerce\\/maho_composer_plugin:mahocommerce\\/maho_composer_plugin:v5.2.5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:mahocommerce\\/maho-composer:mahocommerce\\/maho-composer-plugin:v5.2.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:mahocommerce\\/maho-composer:mahocommerce\\/maho-composer-plugin:v5.2.5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:mahocommerce\\/maho-composer:mahocommerce\\/maho_composer_plugin:v5.2.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:mahocommerce\\/maho-composer:mahocommerce\\/maho_composer_plugin:v5.2.5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:mahocommerce\\/maho_composer:mahocommerce\\/maho-composer-plugin:v5.2.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:mahocommerce\\/maho_composer:mahocommerce\\/maho-composer-plugin:v5.2.5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:mahocommerce\\/maho_composer:mahocommerce\\/maho_composer_plugin:v5.2.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:mahocommerce\\/maho_composer:mahocommerce\\/maho_composer_plugin:v5.2.5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:mahocommerce\\/maho:mahocommerce\\/maho-composer-plugin:v5.2.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:mahocommerce\\/maho:mahocommerce\\/maho-composer-plugin:v5.2.5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:mahocommerce\\/maho:mahocommerce\\/maho_composer_plugin:v5.2.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:mahocommerce\\/maho:mahocommerce\\/maho_composer_plugin:v5.2.5:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -8842,7 +8842,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8857,7 +8857,7 @@
     {
       "bom-ref": "32613741646b9bd0",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/backport.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/backport.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8872,7 +8872,7 @@
     {
       "bom-ref": "4260212f7c4181cb",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/check-js-libraries.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/check-js-libraries.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8887,7 +8887,7 @@
     {
       "bom-ref": "5e19ea2e1f9dfee4",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/codeql-analysis.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/codeql-analysis.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8902,7 +8902,7 @@
     {
       "bom-ref": "91737144fffc2b39",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/docs-preview.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/docs-preview.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8917,7 +8917,7 @@
     {
       "bom-ref": "63d1046ff1e32645",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/docs.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/docs.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8932,7 +8932,7 @@
     {
       "bom-ref": "dc9bdc1a84992eac",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/install-with-prefix.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/install-with-prefix.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8947,7 +8947,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8962,7 +8962,7 @@
     {
       "bom-ref": "2b9cd2e1848dea3c",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/merge-on-green.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/merge-on-green.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8977,7 +8977,7 @@
     {
       "bom-ref": "e1e2bba7dd1b17e6",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/pest.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/pest.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8992,7 +8992,7 @@
     {
       "bom-ref": "2f9a4ebf9db35197",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/phpdoc.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/phpdoc.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9007,7 +9007,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9022,7 +9022,7 @@
     {
       "bom-ref": "f298c210d58e23d6",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/refresh-shards.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/refresh-shards.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9037,7 +9037,7 @@
     {
       "bom-ref": "0460b1143f7fe2c1",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/release-build.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/release-build.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9052,7 +9052,7 @@
     {
       "bom-ref": "8a94ac50b5062d56",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/security-php.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/security-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9067,7 +9067,7 @@
     {
       "bom-ref": "f3ef676f82c38977",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/storage-remote.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/storage-remote.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9082,7 +9082,7 @@
     {
       "bom-ref": "17bee73d399623a9",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/sync-l10n-repo.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/sync-l10n-repo.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9097,7 +9097,7 @@
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9112,7 +9112,7 @@
     {
       "bom-ref": "4c6138ad0b6769b5",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/.github/workflows/update-js-libraries.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/.github/workflows/update-js-libraries.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9127,22 +9127,22 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/composer.lock",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "9e84137e6dbc6e1988c9b687562531eb2255c14b"
+          "content": "cb8f8a5db3fc2f4b84bd56e2713776112ca0b06e"
         },
         {
           "alg": "SHA-256",
-          "content": "221bda4e6a2c7f84f8131fea6cfd2a322bff8f8a606d4a936ff67bc4951a87d4"
+          "content": "f4b0aaa1d71dd620317db290acb8e74b8a2e7ea2e10f4035c44f4050240924a5"
         }
       ]
     },
     {
       "bom-ref": "fd71c2238fc07657",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-default/package-lock.json",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-default/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",

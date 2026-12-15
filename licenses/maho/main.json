@@ -8,15 +8,15 @@
       "MIT",
       "OSL-3.0"
     ],
-    "files_total": 8560,
-    "files_with_copyright_info": 8068,
-    "files_with_licensing_info": 8062,
+    "files_total": 8563,
+    "files_with_copyright_info": 8071,
+    "files_with_licensing_info": 8065,
     "compliant": false
   },
   "license_file_counts": {
     "AFL-3.0": 1199,
     "MIT": 14,
-    "OSL-3.0": 6850,
+    "OSL-3.0": 6853,
     "OSL-3.0')": 1,
     "OSL-3.0',": 1
   }

@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:984fd842-93a5-4db8-8544-19f8f7294803",
+  "serialNumber": "urn:uuid:47ca46d6-cadb-4731-858b-368442df75a8",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-14T18:10:48Z",
+    "timestamp": "2026-12-15T22:22:51Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "bf962d82567b2384",
+      "bom-ref": "bd96659d5e9152f4",
       "type": "file",
       "name": "maho-phpstan-plugin",
       "version": "main",
@@ -261,7 +261,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-phpstan-plugin-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-phpstan-plugin-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -276,7 +276,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-phpstan-plugin-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-phpstan-plugin-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -291,7 +291,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-phpstan-plugin-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-phpstan-plugin-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -306,15 +306,15 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.N26t4DN86D/maho-phpstan-plugin-default/composer.lock",
+      "name": "/tmp/tmp.xT5EHroUmi/maho-phpstan-plugin-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "d52f8ae2027063c391485056283e7e1d749caf8c"
+          "content": "72dc38320f669e6e0fdc2b775d1c9b5dbb3c2f32"
         },
         {
           "alg": "SHA-256",
-          "content": "9743dd70c8b19d6970f70761f9f6dd323fcc13b6398300574fabdaf44ddd8def"
+          "content": "4877ef33245d6c1550742b8c450be11c8e875102b9834491e079f705714653f9"
         }
       ]
     }
