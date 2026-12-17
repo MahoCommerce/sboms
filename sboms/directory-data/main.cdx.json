@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:1e82da15-3007-40fa-8080-617857423057",
+  "serialNumber": "urn:uuid:95842839-33d1-481f-9242-0045d97e229b",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-16T13:50:07Z",
+    "timestamp": "2026-12-17T09:01:31Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "0d4932adba290ea7",
+      "bom-ref": "20534e2945f2262c",
       "type": "file",
       "name": "directory-data",
       "version": "main",
@@ -374,7 +374,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/directory-data-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.grquF2dVvG/directory-data-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -389,7 +389,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/directory-data-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.grquF2dVvG/directory-data-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -404,7 +404,7 @@
     {
       "bom-ref": "62f594948731c9a4",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/directory-data-default/.github/workflows/update-data.yml",
+      "name": "/tmp/tmp.grquF2dVvG/directory-data-default/.github/workflows/update-data.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -419,7 +419,7 @@
     {
       "bom-ref": "00f845f6d2312dc7",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/directory-data-default/.github/workflows/validate.yml",
+      "name": "/tmp/tmp.grquF2dVvG/directory-data-default/.github/workflows/validate.yml",
       "hashes": [
         {
           "alg": "SHA-1",

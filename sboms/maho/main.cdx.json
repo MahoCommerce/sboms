@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:edb5e35b-cbf2-48bd-a54e-d98e1d977c98",
+  "serialNumber": "urn:uuid:8549e3c5-e5be-477b-97cc-a01c0c419732",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-16T13:50:21Z",
+    "timestamp": "2026-12-17T09:01:48Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "283bf1f75bbda3f4",
+      "bom-ref": "3a7a50e4ac55e463",
       "type": "file",
       "name": "maho",
       "version": "main",
@@ -1730,10 +1730,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/api-platform/core@v5.0.9?package-id=20a30f7e9d4cd211",
+      "bom-ref": "pkg:composer/api-platform/core@v5.0.14?package-id=8d1111f66dd8b041",
       "type": "library",
       "name": "api-platform/core",
-      "version": "v5.0.9",
+      "version": "v5.0.14",
       "licenses": [
         {
           "license": {
@@ -1741,8 +1741,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:api-platform\\/core:api-platform\\/core:v5.0.9:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/api-platform/core@v5.0.9",
+      "cpe": "cpe:2.3:a:api-platform\\/core:api-platform\\/core:v5.0.14:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/api-platform/core@v5.0.14",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -1762,23 +1762,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:api-platform\\/core:api_platform\\/core:v5.0.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:api-platform\\/core:api_platform\\/core:v5.0.14:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:api_platform\\/core:api-platform\\/core:v5.0.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:api_platform\\/core:api-platform\\/core:v5.0.14:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:api_platform\\/core:api_platform\\/core:v5.0.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:api_platform\\/core:api_platform\\/core:v5.0.14:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:api:api-platform\\/core:v5.0.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:api:api-platform\\/core:v5.0.14:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:api:api_platform\\/core:v5.0.9:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:api:api_platform\\/core:v5.0.14:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -2251,10 +2251,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/composer/semver@3.6.0?package-id=c3283105c5de4bb4",
+      "bom-ref": "pkg:composer/composer/semver@3.6.2?package-id=dc80e7e45509309b",
       "type": "library",
       "name": "composer/semver",
-      "version": "3.6.0",
+      "version": "3.6.2",
       "licenses": [
         {
           "license": {
@@ -2262,8 +2262,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:composer\\/semver:composer\\/semver:3.6.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/composer/semver@3.6.0",
+      "cpe": "cpe:2.3:a:composer\\/semver:composer\\/semver:3.6.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/composer/semver@3.6.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -2713,12 +2713,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/github/codeql-action@v4.39.5?package-id=510d4bf45cf790d8#analyze",
+      "bom-ref": "pkg:github/github/codeql-action@v4.39.6?package-id=99563d15f83f297f#analyze",
       "type": "library",
       "name": "github/codeql-action/analyze",
-      "version": "v4.39.5",
-      "cpe": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql-action\\/analyze:v4.39.5:*:*:*:*:*:*:*",
-      "purl": "pkg:github/github/codeql-action@v4.39.5#analyze",
+      "version": "v4.39.6",
+      "cpe": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql-action\\/analyze:v4.39.6:*:*:*:*:*:*:*",
+      "purl": "pkg:github/github/codeql-action@v4.39.6#analyze",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -2734,23 +2734,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql_action\\/analyze:v4.39.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql_action\\/analyze:v4.39.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql-action\\/analyze:v4.39.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql-action\\/analyze:v4.39.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql_action\\/analyze:v4.39.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql_action\\/analyze:v4.39.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/analyze:v4.39.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/analyze:v4.39.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/analyze:v4.39.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/analyze:v4.39.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -2759,12 +2759,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/github/codeql-action@v4.39.5?package-id=361635616d7aac0a#init",
+      "bom-ref": "pkg:github/github/codeql-action@v4.39.6?package-id=7cc08fab42b7e4f3#init",
       "type": "library",
       "name": "github/codeql-action/init",
-      "version": "v4.39.5",
-      "cpe": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql-action\\/init:v4.39.5:*:*:*:*:*:*:*",
-      "purl": "pkg:github/github/codeql-action@v4.39.5#init",
+      "version": "v4.39.6",
+      "cpe": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql-action\\/init:v4.39.6:*:*:*:*:*:*:*",
+      "purl": "pkg:github/github/codeql-action@v4.39.6#init",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -2780,23 +2780,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql_action\\/init:v4.39.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql_action\\/init:v4.39.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql-action\\/init:v4.39.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql-action\\/init:v4.39.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql_action\\/init:v4.39.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql_action\\/init:v4.39.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/init:v4.39.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/init:v4.39.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/init:v4.39.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/init:v4.39.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -2805,10 +2805,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/intervention/gif@5.0.2?package-id=de75704b08947959",
+      "bom-ref": "pkg:composer/intervention/gif@5.0.3?package-id=094b5ff0b8277194",
       "type": "library",
       "name": "intervention/gif",
-      "version": "5.0.2",
+      "version": "5.0.3",
       "licenses": [
         {
           "license": {
@@ -2816,8 +2816,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:intervention\\/gif:intervention\\/gif:5.0.2:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/intervention/gif@5.0.2",
+      "cpe": "cpe:2.3:a:intervention\\/gif:intervention\\/gif:5.0.3:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/intervention/gif@5.0.3",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -2842,10 +2842,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/intervention/image@4.4.2?package-id=45f406d276530e35",
+      "bom-ref": "pkg:composer/intervention/image@4.4.3?package-id=2376603be1fd44f0",
       "type": "library",
       "name": "intervention/image",
-      "version": "4.4.2",
+      "version": "4.4.3",
       "licenses": [
         {
           "license": {
@@ -2853,8 +2853,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:intervention\\/image:intervention\\/image:4.4.2:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/intervention/image@4.4.2",
+      "cpe": "cpe:2.3:a:intervention\\/image:intervention\\/image:4.4.3:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/intervention/image@4.4.3",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -3166,10 +3166,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/league/html-to-markdown@5.2.3?package-id=bf2dc8a351ffe1a0",
+      "bom-ref": "pkg:composer/league/html-to-markdown@5.2.4?package-id=be6a4d12032d8733",
       "type": "library",
       "name": "league/html-to-markdown",
-      "version": "5.2.3",
+      "version": "5.2.4",
       "licenses": [
         {
           "license": {
@@ -3177,8 +3177,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:league\\/html-to-markdown:league\\/html-to-markdown:5.2.3:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/league/html-to-markdown@5.2.3",
+      "cpe": "cpe:2.3:a:league\\/html-to-markdown:league\\/html-to-markdown:5.2.4:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/league/html-to-markdown@5.2.4",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -3198,39 +3198,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/html-to-markdown:league\\/html_to_markdown:5.2.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/html-to-markdown:league\\/html_to_markdown:5.2.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/html_to_markdown:league\\/html-to-markdown:5.2.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/html_to_markdown:league\\/html-to-markdown:5.2.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/html_to_markdown:league\\/html_to_markdown:5.2.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/html_to_markdown:league\\/html_to_markdown:5.2.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/html-to:league\\/html-to-markdown:5.2.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/html-to:league\\/html-to-markdown:5.2.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/html-to:league\\/html_to_markdown:5.2.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/html-to:league\\/html_to_markdown:5.2.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/html_to:league\\/html-to-markdown:5.2.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/html_to:league\\/html-to-markdown:5.2.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/html_to:league\\/html_to_markdown:5.2.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/html_to:league\\/html_to_markdown:5.2.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/html:league\\/html-to-markdown:5.2.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/html:league\\/html-to-markdown:5.2.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/html:league\\/html_to_markdown:5.2.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/html:league\\/html_to_markdown:5.2.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -3312,10 +3312,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/league/uri@7.10.0?package-id=75827a32618ad1e7",
+      "bom-ref": "pkg:composer/league/uri@7.10.1?package-id=1421cee4bda48b76",
       "type": "library",
       "name": "league/uri",
-      "version": "7.10.0",
+      "version": "7.10.1",
       "licenses": [
         {
           "license": {
@@ -3323,8 +3323,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:league\\/uri:league\\/uri:7.10.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/league/uri@7.10.0",
+      "cpe": "cpe:2.3:a:league\\/uri:league\\/uri:7.10.1:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/league/uri@7.10.1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -3349,10 +3349,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/league/uri-interfaces@7.10.0?package-id=7cf1590e437daa4c",
+      "bom-ref": "pkg:composer/league/uri-interfaces@7.10.1?package-id=cec6dd237808cb8c",
       "type": "library",
       "name": "league/uri-interfaces",
-      "version": "7.10.0",
+      "version": "7.10.1",
       "licenses": [
         {
           "license": {
@@ -3360,8 +3360,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:league\\/uri-interfaces:league\\/uri-interfaces:7.10.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/league/uri-interfaces@7.10.0",
+      "cpe": "cpe:2.3:a:league\\/uri-interfaces:league\\/uri-interfaces:7.10.1:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/league/uri-interfaces@7.10.1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -3381,23 +3381,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/uri-interfaces:league\\/uri_interfaces:7.10.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/uri-interfaces:league\\/uri_interfaces:7.10.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/uri_interfaces:league\\/uri-interfaces:7.10.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/uri_interfaces:league\\/uri-interfaces:7.10.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/uri_interfaces:league\\/uri_interfaces:7.10.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/uri_interfaces:league\\/uri_interfaces:7.10.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/uri:league\\/uri-interfaces:7.10.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/uri:league\\/uri-interfaces:7.10.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:league\\/uri:league\\/uri_interfaces:7.10.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:league\\/uri:league\\/uri_interfaces:7.10.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -3513,10 +3513,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/mahocommerce/icons@3.55.0?package-id=93f494cb06ba976b",
+      "bom-ref": "pkg:composer/mahocommerce/icons@3.56.0?package-id=5d6ce92395787c6c",
       "type": "library",
       "name": "mahocommerce/icons",
-      "version": "3.55.0",
+      "version": "3.56.0",
       "licenses": [
         {
           "license": {
@@ -3524,8 +3524,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:mahocommerce\\/icons:mahocommerce\\/icons:3.55.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/mahocommerce/icons@3.55.0",
+      "cpe": "cpe:2.3:a:mahocommerce\\/icons:mahocommerce\\/icons:3.56.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/mahocommerce/icons@3.56.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -4053,10 +4053,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/oskarstark/enum-helper@1.8.4?package-id=0e2acbe729968d39",
+      "bom-ref": "pkg:composer/oskarstark/enum-helper@1.9.0?package-id=9980550cd483c720",
       "type": "library",
       "name": "oskarstark/enum-helper",
-      "version": "1.8.4",
+      "version": "1.9.0",
       "licenses": [
         {
           "license": {
@@ -4064,8 +4064,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:oskarstark\\/enum-helper:oskarstark\\/enum-helper:1.8.4:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/oskarstark/enum-helper@1.8.4",
+      "cpe": "cpe:2.3:a:oskarstark\\/enum-helper:oskarstark\\/enum-helper:1.9.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/oskarstark/enum-helper@1.9.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -4085,23 +4085,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:oskarstark\\/enum-helper:oskarstark\\/enum_helper:1.8.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:oskarstark\\/enum-helper:oskarstark\\/enum_helper:1.9.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:oskarstark\\/enum_helper:oskarstark\\/enum-helper:1.8.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:oskarstark\\/enum_helper:oskarstark\\/enum-helper:1.9.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:oskarstark\\/enum_helper:oskarstark\\/enum_helper:1.8.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:oskarstark\\/enum_helper:oskarstark\\/enum_helper:1.9.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:oskarstark\\/enum:oskarstark\\/enum-helper:1.8.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:oskarstark\\/enum:oskarstark\\/enum-helper:1.9.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:oskarstark\\/enum:oskarstark\\/enum_helper:1.8.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:oskarstark\\/enum:oskarstark\\/enum_helper:1.9.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -4731,10 +4731,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/phpstan/phpdoc-parser@2.4.2?package-id=fb40435d1cd68cfb",
+      "bom-ref": "pkg:composer/phpstan/phpdoc-parser@2.6.1?package-id=6acb3aaa9ee1681a",
       "type": "library",
       "name": "phpstan/phpdoc-parser",
-      "version": "2.4.2",
+      "version": "2.6.1",
       "licenses": [
         {
           "license": {
@@ -4742,8 +4742,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:phpstan\\/phpdoc-parser:phpstan\\/phpdoc-parser:2.4.2:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/phpstan/phpdoc-parser@2.4.2",
+      "cpe": "cpe:2.3:a:phpstan\\/phpdoc-parser:phpstan\\/phpdoc-parser:2.6.1:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/phpstan/phpdoc-parser@2.6.1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -4763,23 +4763,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:phpstan\\/phpdoc-parser:phpstan\\/phpdoc_parser:2.4.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:phpstan\\/phpdoc-parser:phpstan\\/phpdoc_parser:2.6.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:phpstan\\/phpdoc_parser:phpstan\\/phpdoc-parser:2.4.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:phpstan\\/phpdoc_parser:phpstan\\/phpdoc-parser:2.6.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:phpstan\\/phpdoc_parser:phpstan\\/phpdoc_parser:2.4.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:phpstan\\/phpdoc_parser:phpstan\\/phpdoc_parser:2.6.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:phpstan\\/phpdoc:phpstan\\/phpdoc-parser:2.4.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:phpstan\\/phpdoc:phpstan\\/phpdoc-parser:2.6.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:phpstan\\/phpdoc:phpstan\\/phpdoc_parser:2.4.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:phpstan\\/phpdoc:phpstan\\/phpdoc_parser:2.6.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -6043,10 +6043,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/asset@v8.1.12?package-id=481ec79cdfc46ab1",
+      "bom-ref": "pkg:composer/symfony/asset@v8.2.2?package-id=37f5a3ca50f34804",
       "type": "library",
       "name": "symfony/asset",
-      "version": "v8.1.12",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6054,8 +6054,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/asset:symfony\\/asset:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/asset@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/asset:symfony\\/asset:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/asset@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6080,10 +6080,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/cache@v8.1.13?package-id=3308cb4ba475995b",
+      "bom-ref": "pkg:composer/symfony/cache@v8.2.2?package-id=15429cdd2a0c4361",
       "type": "library",
       "name": "symfony/cache",
-      "version": "v8.1.13",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6091,8 +6091,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/cache:symfony\\/cache:v8.1.13:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/cache@v8.1.13",
+      "cpe": "cpe:2.3:a:symfony\\/cache:symfony\\/cache:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/cache@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6174,10 +6174,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/clock@v8.1.9?package-id=cab50b1f0917e82b",
+      "bom-ref": "pkg:composer/symfony/clock@v8.2.0?package-id=1707bed701ad5fb1",
       "type": "library",
       "name": "symfony/clock",
-      "version": "v8.1.9",
+      "version": "v8.2.0",
       "licenses": [
         {
           "license": {
@@ -6185,8 +6185,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/clock:symfony\\/clock:v8.1.9:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/clock@v8.1.9",
+      "cpe": "cpe:2.3:a:symfony\\/clock:symfony\\/clock:v8.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/clock@v8.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6211,10 +6211,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/config@v8.1.12?package-id=8a2a56550d90c022",
+      "bom-ref": "pkg:composer/symfony/config@v8.2.2?package-id=d50ef3bcd4a00feb",
       "type": "library",
       "name": "symfony/config",
-      "version": "v8.1.12",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6222,8 +6222,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/config:symfony\\/config:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/config@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/config:symfony\\/config:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/config@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6248,10 +6248,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/console@v8.1.12?package-id=7ca12b829acf58cf",
+      "bom-ref": "pkg:composer/symfony/console@v8.2.2?package-id=cd5890dc7288666d",
       "type": "library",
       "name": "symfony/console",
-      "version": "v8.1.12",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6259,8 +6259,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/console:symfony\\/console:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/console@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/console:symfony\\/console:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/console@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6285,10 +6285,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/css-selector@v8.1.10?package-id=7ec5708659234b0d",
+      "bom-ref": "pkg:composer/symfony/css-selector@v8.2.1?package-id=75814dda26249a52",
       "type": "library",
       "name": "symfony/css-selector",
-      "version": "v8.1.10",
+      "version": "v8.2.1",
       "licenses": [
         {
           "license": {
@@ -6296,8 +6296,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/css-selector:symfony\\/css-selector:v8.1.10:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/css-selector@v8.1.10",
+      "cpe": "cpe:2.3:a:symfony\\/css-selector:symfony\\/css-selector:v8.2.1:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/css-selector@v8.2.1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6317,23 +6317,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/css-selector:symfony\\/css_selector:v8.1.10:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/css-selector:symfony\\/css_selector:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/css_selector:symfony\\/css-selector:v8.1.10:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/css_selector:symfony\\/css-selector:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/css_selector:symfony\\/css_selector:v8.1.10:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/css_selector:symfony\\/css_selector:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/css:symfony\\/css-selector:v8.1.10:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/css:symfony\\/css-selector:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/css:symfony\\/css_selector:v8.1.10:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/css:symfony\\/css_selector:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -6342,10 +6342,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/dependency-injection@v8.1.12?package-id=b20ada77da97f6b5",
+      "bom-ref": "pkg:composer/symfony/dependency-injection@v8.2.2?package-id=eb049371119285c0",
       "type": "library",
       "name": "symfony/dependency-injection",
-      "version": "v8.1.12",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6353,8 +6353,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/dependency-injection:symfony\\/dependency-injection:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/dependency-injection@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/dependency-injection:symfony\\/dependency-injection:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/dependency-injection@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6374,23 +6374,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/dependency-injection:symfony\\/dependency_injection:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/dependency-injection:symfony\\/dependency_injection:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/dependency_injection:symfony\\/dependency-injection:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/dependency_injection:symfony\\/dependency-injection:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/dependency_injection:symfony\\/dependency_injection:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/dependency_injection:symfony\\/dependency_injection:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/dependency:symfony\\/dependency-injection:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/dependency:symfony\\/dependency-injection:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/dependency:symfony\\/dependency_injection:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/dependency:symfony\\/dependency_injection:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -6456,10 +6456,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/error-handler@v8.2.0?package-id=67dc436e7ef991f3",
+      "bom-ref": "pkg:composer/symfony/error-handler@v8.2.2?package-id=f866c29c2908f964",
       "type": "library",
       "name": "symfony/error-handler",
-      "version": "v8.2.0",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6467,8 +6467,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/error-handler:symfony\\/error-handler:v8.2.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/error-handler@v8.2.0",
+      "cpe": "cpe:2.3:a:symfony\\/error-handler:symfony\\/error-handler:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/error-handler@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6488,23 +6488,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/error-handler:symfony\\/error_handler:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/error-handler:symfony\\/error_handler:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/error_handler:symfony\\/error-handler:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/error_handler:symfony\\/error-handler:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/error_handler:symfony\\/error_handler:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/error_handler:symfony\\/error_handler:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/error:symfony\\/error-handler:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/error:symfony\\/error-handler:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/error:symfony\\/error_handler:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/error:symfony\\/error_handler:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -6513,10 +6513,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/event-dispatcher@v8.1.5?package-id=501b51296931e6c6",
+      "bom-ref": "pkg:composer/symfony/event-dispatcher@v8.2.1?package-id=7ed2edbee61c3571",
       "type": "library",
       "name": "symfony/event-dispatcher",
-      "version": "v8.1.5",
+      "version": "v8.2.1",
       "licenses": [
         {
           "license": {
@@ -6524,8 +6524,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/event-dispatcher:symfony\\/event-dispatcher:v8.1.5:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/event-dispatcher@v8.1.5",
+      "cpe": "cpe:2.3:a:symfony\\/event-dispatcher:symfony\\/event-dispatcher:v8.2.1:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/event-dispatcher@v8.2.1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6545,23 +6545,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/event-dispatcher:symfony\\/event_dispatcher:v8.1.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/event-dispatcher:symfony\\/event_dispatcher:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/event_dispatcher:symfony\\/event-dispatcher:v8.1.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/event_dispatcher:symfony\\/event-dispatcher:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/event_dispatcher:symfony\\/event_dispatcher:v8.1.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/event_dispatcher:symfony\\/event_dispatcher:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/event:symfony\\/event-dispatcher:v8.1.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/event:symfony\\/event-dispatcher:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/event:symfony\\/event_dispatcher:v8.1.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/event:symfony\\/event_dispatcher:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -6643,10 +6643,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/expression-language@v8.2.0?package-id=2e81b404ac5e7f5b",
+      "bom-ref": "pkg:composer/symfony/expression-language@v8.2.2?package-id=afafdc2c0e2ff22e",
       "type": "library",
       "name": "symfony/expression-language",
-      "version": "v8.2.0",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6654,8 +6654,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/expression-language:symfony\\/expression-language:v8.2.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/expression-language@v8.2.0",
+      "cpe": "cpe:2.3:a:symfony\\/expression-language:symfony\\/expression-language:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/expression-language@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6675,23 +6675,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/expression-language:symfony\\/expression_language:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/expression-language:symfony\\/expression_language:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/expression_language:symfony\\/expression-language:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/expression_language:symfony\\/expression-language:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/expression_language:symfony\\/expression_language:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/expression_language:symfony\\/expression_language:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/expression:symfony\\/expression-language:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/expression:symfony\\/expression-language:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/expression:symfony\\/expression_language:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/expression:symfony\\/expression_language:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -6700,10 +6700,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/filesystem@v8.2.0?package-id=0d6f0c964423e6ce",
+      "bom-ref": "pkg:composer/symfony/filesystem@v8.2.2?package-id=6f8e08ae822a6e36",
       "type": "library",
       "name": "symfony/filesystem",
-      "version": "v8.2.0",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6711,8 +6711,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/filesystem:symfony\\/filesystem:v8.2.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/filesystem@v8.2.0",
+      "cpe": "cpe:2.3:a:symfony\\/filesystem:symfony\\/filesystem:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/filesystem@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6737,10 +6737,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/finder@v8.1.12?package-id=cba562c02b1a0fd6",
+      "bom-ref": "pkg:composer/symfony/finder@v8.2.2?package-id=2d40be931382309b",
       "type": "library",
       "name": "symfony/finder",
-      "version": "v8.1.12",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6748,8 +6748,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/finder:symfony\\/finder:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/finder@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/finder:symfony\\/finder:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/finder@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6774,10 +6774,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/framework-bundle@v8.1.12?package-id=8b14bfb1c02dc953",
+      "bom-ref": "pkg:composer/symfony/framework-bundle@v8.2.2?package-id=ad779c6fcff4303a",
       "type": "library",
       "name": "symfony/framework-bundle",
-      "version": "v8.1.12",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6785,8 +6785,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/framework-bundle:symfony\\/framework-bundle:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/framework-bundle@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/framework-bundle:symfony\\/framework-bundle:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/framework-bundle@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6806,23 +6806,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/framework-bundle:symfony\\/framework_bundle:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/framework-bundle:symfony\\/framework_bundle:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/framework_bundle:symfony\\/framework-bundle:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/framework_bundle:symfony\\/framework-bundle:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/framework_bundle:symfony\\/framework_bundle:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/framework_bundle:symfony\\/framework_bundle:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/framework:symfony\\/framework-bundle:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/framework:symfony\\/framework-bundle:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/framework:symfony\\/framework_bundle:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/framework:symfony\\/framework_bundle:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -6831,10 +6831,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/html-sanitizer@v8.1.12?package-id=eb83c058decb0276",
+      "bom-ref": "pkg:composer/symfony/html-sanitizer@v8.2.2?package-id=ffdff294d767e036",
       "type": "library",
       "name": "symfony/html-sanitizer",
-      "version": "v8.1.12",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6842,8 +6842,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/html-sanitizer:symfony\\/html-sanitizer:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/html-sanitizer@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/html-sanitizer:symfony\\/html-sanitizer:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/html-sanitizer@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6863,23 +6863,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/html-sanitizer:symfony\\/html_sanitizer:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/html-sanitizer:symfony\\/html_sanitizer:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/html_sanitizer:symfony\\/html-sanitizer:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/html_sanitizer:symfony\\/html-sanitizer:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/html_sanitizer:symfony\\/html_sanitizer:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/html_sanitizer:symfony\\/html_sanitizer:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/html:symfony\\/html-sanitizer:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/html:symfony\\/html-sanitizer:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/html:symfony\\/html_sanitizer:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/html:symfony\\/html_sanitizer:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -6888,10 +6888,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/http-client@v8.1.12?package-id=70dc7ca4d9a9b4de",
+      "bom-ref": "pkg:composer/symfony/http-client@v8.2.2?package-id=83f2d7704e5de692",
       "type": "library",
       "name": "symfony/http-client",
-      "version": "v8.1.12",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -6899,8 +6899,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/http-client:symfony\\/http-client:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/http-client@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/http-client:symfony\\/http-client:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/http-client@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6920,23 +6920,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http-client:symfony\\/http_client:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http-client:symfony\\/http_client:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http-client:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http-client:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http_client:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http_client:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http-client:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http-client:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http_client:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http_client:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -7018,10 +7018,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/http-foundation@v8.2.0?package-id=a67d6ad3748c06e9",
+      "bom-ref": "pkg:composer/symfony/http-foundation@v8.2.2?package-id=fa0344f6cf8d8caf",
       "type": "library",
       "name": "symfony/http-foundation",
-      "version": "v8.2.0",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -7029,8 +7029,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/http-foundation:symfony\\/http-foundation:v8.2.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/http-foundation@v8.2.0",
+      "cpe": "cpe:2.3:a:symfony\\/http-foundation:symfony\\/http-foundation:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/http-foundation@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -7050,23 +7050,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http-foundation:symfony\\/http_foundation:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http-foundation:symfony\\/http_foundation:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http_foundation:symfony\\/http-foundation:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http_foundation:symfony\\/http-foundation:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http_foundation:symfony\\/http_foundation:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http_foundation:symfony\\/http_foundation:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http-foundation:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http-foundation:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http_foundation:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http_foundation:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -7075,10 +7075,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/http-kernel@v8.1.13?package-id=685eb6fb3f987a9d",
+      "bom-ref": "pkg:composer/symfony/http-kernel@v8.2.2?package-id=d41b8a7a1f99d3ba",
       "type": "library",
       "name": "symfony/http-kernel",
-      "version": "v8.1.13",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -7086,8 +7086,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/http-kernel:symfony\\/http-kernel:v8.1.13:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/http-kernel@v8.1.13",
+      "cpe": "cpe:2.3:a:symfony\\/http-kernel:symfony\\/http-kernel:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/http-kernel@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -7107,23 +7107,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http-kernel:symfony\\/http_kernel:v8.1.13:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http-kernel:symfony\\/http_kernel:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http_kernel:symfony\\/http-kernel:v8.1.13:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http_kernel:symfony\\/http-kernel:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http_kernel:symfony\\/http_kernel:v8.1.13:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http_kernel:symfony\\/http_kernel:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http-kernel:v8.1.13:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http-kernel:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http_kernel:v8.1.13:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http_kernel:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -7132,10 +7132,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/mailer@v8.1.12?package-id=46997047d0992f70",
+      "bom-ref": "pkg:composer/symfony/mailer@v8.2.2?package-id=cf195449da78011e",
       "type": "library",
       "name": "symfony/mailer",
-      "version": "v8.1.12",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -7143,8 +7143,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/mailer:symfony\\/mailer:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/mailer@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/mailer:symfony\\/mailer:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/mailer@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -7226,10 +7226,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/messenger@v8.1.12?package-id=5c4f5f9f4e5d575b",
+      "bom-ref": "pkg:composer/symfony/messenger@v8.2.2?package-id=1684869d0bd60a53",
       "type": "library",
       "name": "symfony/messenger",
-      "version": "v8.1.12",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -7237,8 +7237,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/messenger:symfony\\/messenger:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/messenger@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/messenger:symfony\\/messenger:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/messenger@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -7263,10 +7263,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/mime@v8.2.0?package-id=6c010ff8d1c2a48d",
+      "bom-ref": "pkg:composer/symfony/mime@v8.2.2?package-id=f6313c100c749501",
       "type": "library",
       "name": "symfony/mime",
-      "version": "v8.2.0",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -7274,8 +7274,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/mime:symfony\\/mime:v8.2.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/mime@v8.2.0",
+      "cpe": "cpe:2.3:a:symfony\\/mime:symfony\\/mime:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/mime@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -7300,10 +7300,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/object-mapper@v8.2.0?package-id=56a053f33c6fdd70",
+      "bom-ref": "pkg:composer/symfony/object-mapper@v8.2.2?package-id=8949518a60311eb4",
       "type": "library",
       "name": "symfony/object-mapper",
-      "version": "v8.2.0",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -7311,8 +7311,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/object-mapper:symfony\\/object-mapper:v8.2.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/object-mapper@v8.2.0",
+      "cpe": "cpe:2.3:a:symfony\\/object-mapper:symfony\\/object-mapper:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/object-mapper@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -7332,23 +7332,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/object-mapper:symfony\\/object_mapper:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/object-mapper:symfony\\/object_mapper:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/object_mapper:symfony\\/object-mapper:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/object_mapper:symfony\\/object-mapper:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/object_mapper:symfony\\/object_mapper:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/object_mapper:symfony\\/object_mapper:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/object:symfony\\/object-mapper:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/object:symfony\\/object-mapper:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/object:symfony\\/object_mapper:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/object:symfony\\/object_mapper:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -7357,10 +7357,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/password-hasher@v8.1.0?package-id=820c6e3d4a1aed0b",
+      "bom-ref": "pkg:composer/symfony/password-hasher@v8.2.0?package-id=0d920ab53665346d",
       "type": "library",
       "name": "symfony/password-hasher",
-      "version": "v8.1.0",
+      "version": "v8.2.0",
       "licenses": [
         {
           "license": {
@@ -7368,8 +7368,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/password-hasher:symfony\\/password-hasher:v8.1.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/password-hasher@v8.1.0",
+      "cpe": "cpe:2.3:a:symfony\\/password-hasher:symfony\\/password-hasher:v8.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/password-hasher@v8.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -7389,23 +7389,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/password-hasher:symfony\\/password_hasher:v8.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/password-hasher:symfony\\/password_hasher:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/password_hasher:symfony\\/password-hasher:v8.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/password_hasher:symfony\\/password-hasher:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/password_hasher:symfony\\/password_hasher:v8.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/password_hasher:symfony\\/password_hasher:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/password:symfony\\/password-hasher:v8.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/password:symfony\\/password-hasher:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/password:symfony\\/password_hasher:v8.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/password:symfony\\/password_hasher:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -7471,10 +7471,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/polyfill-uuid@v1.43.0?package-id=bea7e41a2e5cf1e8",
+      "bom-ref": "pkg:composer/symfony/process@v8.2.2?package-id=08101dcee60a5d54",
       "type": "library",
-      "name": "symfony/polyfill-uuid",
-      "version": "v1.43.0",
+      "name": "symfony/process",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -7482,8 +7482,45 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/polyfill-uuid:symfony\\/polyfill-uuid:v1.43.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/polyfill-uuid@v1.43.0",
+      "cpe": "cpe:2.3:a:symfony\\/process:symfony\\/process:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/process@v8.2.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "php-composer-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "php"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "php-composer"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "php-composer-lock-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/composer.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/property-access@v8.2.2?package-id=0345b640df88c107",
+      "type": "library",
+      "name": "symfony/property-access",
+      "version": "v8.2.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:symfony\\/property-access:symfony\\/property-access:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/property-access@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -7503,23 +7540,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/polyfill-uuid:symfony\\/polyfill_uuid:v1.43.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/property-access:symfony\\/property_access:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/polyfill_uuid:symfony\\/polyfill-uuid:v1.43.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/property_access:symfony\\/property-access:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/polyfill_uuid:symfony\\/polyfill_uuid:v1.43.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/property_access:symfony\\/property_access:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/polyfill:symfony\\/polyfill-uuid:v1.43.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/property:symfony\\/property-access:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/polyfill:symfony\\/polyfill_uuid:v1.43.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/property:symfony\\/property_access:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -7528,9 +7565,306 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/process@v8.2.0?package-id=1440a2800e040a93",
+      "bom-ref": "pkg:composer/symfony/property-info@v8.2.2?package-id=9530c58f66ebf81d",
       "type": "library",
-      "name": "symfony/process",
+      "name": "symfony/property-info",
+      "version": "v8.2.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:symfony\\/property-info:symfony\\/property-info:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/property-info@v8.2.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "php-composer-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "php"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "php-composer"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "php-composer-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/property-info:symfony\\/property_info:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/property_info:symfony\\/property-info:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/property_info:symfony\\/property_info:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/property:symfony\\/property-info:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/property:symfony\\/property_info:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/composer.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/psr-http-message-bridge@v8.2.2?package-id=d9848353aa22b89a",
+      "type": "library",
+      "name": "symfony/psr-http-message-bridge",
+      "version": "v8.2.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:symfony\\/psr-http-message-bridge:symfony\\/psr-http-message-bridge:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/psr-http-message-bridge@v8.2.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "php-composer-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "php"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "php-composer"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "php-composer-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr-http-message-bridge:symfony\\/psr_http_message_bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr_http_message_bridge:symfony\\/psr-http-message-bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr_http_message_bridge:symfony\\/psr_http_message_bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr-http-message:symfony\\/psr-http-message-bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr-http-message:symfony\\/psr_http_message_bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr_http_message:symfony\\/psr-http-message-bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr_http_message:symfony\\/psr_http_message_bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr-http:symfony\\/psr-http-message-bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr-http:symfony\\/psr_http_message_bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr_http:symfony\\/psr-http-message-bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr_http:symfony\\/psr_http_message_bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr:symfony\\/psr-http-message-bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/psr:symfony\\/psr_http_message_bridge:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/composer.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/routing@v8.2.2?package-id=9d4d74bd83eda59f",
+      "type": "library",
+      "name": "symfony/routing",
+      "version": "v8.2.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:symfony\\/routing:symfony\\/routing:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/routing@v8.2.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "php-composer-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "php"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "php-composer"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "php-composer-lock-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/composer.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/security-bundle@v8.2.2?package-id=859c7110430a1731",
+      "type": "library",
+      "name": "symfony/security-bundle",
+      "version": "v8.2.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:symfony\\/security-bundle:symfony\\/security-bundle:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/security-bundle@v8.2.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "php-composer-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "php"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "php-composer"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "php-composer-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/security-bundle:symfony\\/security_bundle:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/security_bundle:symfony\\/security-bundle:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/security_bundle:symfony\\/security_bundle:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security-bundle:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security_bundle:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/composer.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/security-core@v8.2.2?package-id=fef8d897a0e7acf5",
+      "type": "library",
+      "name": "symfony/security-core",
+      "version": "v8.2.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:symfony\\/security-core:symfony\\/security-core:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/security-core@v8.2.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "php-composer-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "php"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "php-composer"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "php-composer-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/security-core:symfony\\/security_core:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/security_core:symfony\\/security-core:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/security_core:symfony\\/security_core:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security-core:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security_core:v8.2.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/composer.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:composer/symfony/security-csrf@v8.2.0?package-id=eaf65837094a1154",
+      "type": "library",
+      "name": "symfony/security-csrf",
       "version": "v8.2.0",
       "licenses": [
         {
@@ -7539,45 +7873,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/process:symfony\\/process:v8.2.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/process@v8.2.0",
-      "properties": [
-        {
-          "name": "syft:package:foundBy",
-          "value": "php-composer-lock-cataloger"
-        },
-        {
-          "name": "syft:package:language",
-          "value": "php"
-        },
-        {
-          "name": "syft:package:type",
-          "value": "php-composer"
-        },
-        {
-          "name": "syft:package:metadataType",
-          "value": "php-composer-lock-entry"
-        },
-        {
-          "name": "syft:location:0:path",
-          "value": "/composer.lock"
-        }
-      ]
-    },
-    {
-      "bom-ref": "pkg:composer/symfony/property-access@v8.1.13?package-id=aaa67da0ca8877bd",
-      "type": "library",
-      "name": "symfony/property-access",
-      "version": "v8.1.13",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "cpe": "cpe:2.3:a:symfony\\/property-access:symfony\\/property-access:v8.1.13:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/property-access@v8.1.13",
+      "cpe": "cpe:2.3:a:symfony\\/security-csrf:symfony\\/security-csrf:v8.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/security-csrf@v8.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -7597,23 +7894,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/property-access:symfony\\/property_access:v8.1.13:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/security-csrf:symfony\\/security_csrf:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/property_access:symfony\\/property-access:v8.1.13:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/security_csrf:symfony\\/security-csrf:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/property_access:symfony\\/property_access:v8.1.13:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/security_csrf:symfony\\/security_csrf:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/property:symfony\\/property-access:v8.1.13:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security-csrf:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/property:symfony\\/property_access:v8.1.13:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security_csrf:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -7622,364 +7919,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/property-info@v8.1.12?package-id=69805c287af7bb14",
-      "type": "library",
-      "name": "symfony/property-info",
-      "version": "v8.1.12",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "cpe": "cpe:2.3:a:symfony\\/property-info:symfony\\/property-info:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/property-info@v8.1.12",
-      "properties": [
-        {
-          "name": "syft:package:foundBy",
-          "value": "php-composer-lock-cataloger"
-        },
-        {
-          "name": "syft:package:language",
-          "value": "php"
-        },
-        {
-          "name": "syft:package:type",
-          "value": "php-composer"
-        },
-        {
-          "name": "syft:package:metadataType",
-          "value": "php-composer-lock-entry"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/property-info:symfony\\/property_info:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/property_info:symfony\\/property-info:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/property_info:symfony\\/property_info:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/property:symfony\\/property-info:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/property:symfony\\/property_info:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:location:0:path",
-          "value": "/composer.lock"
-        }
-      ]
-    },
-    {
-      "bom-ref": "pkg:composer/symfony/psr-http-message-bridge@v8.1.12?package-id=e6dfc9e1cf54de32",
-      "type": "library",
-      "name": "symfony/psr-http-message-bridge",
-      "version": "v8.1.12",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "cpe": "cpe:2.3:a:symfony\\/psr-http-message-bridge:symfony\\/psr-http-message-bridge:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/psr-http-message-bridge@v8.1.12",
-      "properties": [
-        {
-          "name": "syft:package:foundBy",
-          "value": "php-composer-lock-cataloger"
-        },
-        {
-          "name": "syft:package:language",
-          "value": "php"
-        },
-        {
-          "name": "syft:package:type",
-          "value": "php-composer"
-        },
-        {
-          "name": "syft:package:metadataType",
-          "value": "php-composer-lock-entry"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr-http-message-bridge:symfony\\/psr_http_message_bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr_http_message_bridge:symfony\\/psr-http-message-bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr_http_message_bridge:symfony\\/psr_http_message_bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr-http-message:symfony\\/psr-http-message-bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr-http-message:symfony\\/psr_http_message_bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr_http_message:symfony\\/psr-http-message-bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr_http_message:symfony\\/psr_http_message_bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr-http:symfony\\/psr-http-message-bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr-http:symfony\\/psr_http_message_bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr_http:symfony\\/psr-http-message-bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr_http:symfony\\/psr_http_message_bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr:symfony\\/psr-http-message-bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/psr:symfony\\/psr_http_message_bridge:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:location:0:path",
-          "value": "/composer.lock"
-        }
-      ]
-    },
-    {
-      "bom-ref": "pkg:composer/symfony/routing@v8.1.12?package-id=c4839d3666acc85a",
-      "type": "library",
-      "name": "symfony/routing",
-      "version": "v8.1.12",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "cpe": "cpe:2.3:a:symfony\\/routing:symfony\\/routing:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/routing@v8.1.12",
-      "properties": [
-        {
-          "name": "syft:package:foundBy",
-          "value": "php-composer-lock-cataloger"
-        },
-        {
-          "name": "syft:package:language",
-          "value": "php"
-        },
-        {
-          "name": "syft:package:type",
-          "value": "php-composer"
-        },
-        {
-          "name": "syft:package:metadataType",
-          "value": "php-composer-lock-entry"
-        },
-        {
-          "name": "syft:location:0:path",
-          "value": "/composer.lock"
-        }
-      ]
-    },
-    {
-      "bom-ref": "pkg:composer/symfony/security-bundle@v8.1.12?package-id=962619ea160ec5f3",
-      "type": "library",
-      "name": "symfony/security-bundle",
-      "version": "v8.1.12",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "cpe": "cpe:2.3:a:symfony\\/security-bundle:symfony\\/security-bundle:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/security-bundle@v8.1.12",
-      "properties": [
-        {
-          "name": "syft:package:foundBy",
-          "value": "php-composer-lock-cataloger"
-        },
-        {
-          "name": "syft:package:language",
-          "value": "php"
-        },
-        {
-          "name": "syft:package:type",
-          "value": "php-composer"
-        },
-        {
-          "name": "syft:package:metadataType",
-          "value": "php-composer-lock-entry"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security-bundle:symfony\\/security_bundle:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security_bundle:symfony\\/security-bundle:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security_bundle:symfony\\/security_bundle:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security-bundle:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security_bundle:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:location:0:path",
-          "value": "/composer.lock"
-        }
-      ]
-    },
-    {
-      "bom-ref": "pkg:composer/symfony/security-core@v8.1.12?package-id=3bd02debe2a89b8b",
-      "type": "library",
-      "name": "symfony/security-core",
-      "version": "v8.1.12",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "cpe": "cpe:2.3:a:symfony\\/security-core:symfony\\/security-core:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/security-core@v8.1.12",
-      "properties": [
-        {
-          "name": "syft:package:foundBy",
-          "value": "php-composer-lock-cataloger"
-        },
-        {
-          "name": "syft:package:language",
-          "value": "php"
-        },
-        {
-          "name": "syft:package:type",
-          "value": "php-composer"
-        },
-        {
-          "name": "syft:package:metadataType",
-          "value": "php-composer-lock-entry"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security-core:symfony\\/security_core:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security_core:symfony\\/security-core:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security_core:symfony\\/security_core:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security-core:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security_core:v8.1.12:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:location:0:path",
-          "value": "/composer.lock"
-        }
-      ]
-    },
-    {
-      "bom-ref": "pkg:composer/symfony/security-csrf@v8.1.0?package-id=240cba6936a640fe",
-      "type": "library",
-      "name": "symfony/security-csrf",
-      "version": "v8.1.0",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "cpe": "cpe:2.3:a:symfony\\/security-csrf:symfony\\/security-csrf:v8.1.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/security-csrf@v8.1.0",
-      "properties": [
-        {
-          "name": "syft:package:foundBy",
-          "value": "php-composer-lock-cataloger"
-        },
-        {
-          "name": "syft:package:language",
-          "value": "php"
-        },
-        {
-          "name": "syft:package:type",
-          "value": "php-composer"
-        },
-        {
-          "name": "syft:package:metadataType",
-          "value": "php-composer-lock-entry"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security-csrf:symfony\\/security_csrf:v8.1.0:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security_csrf:symfony\\/security-csrf:v8.1.0:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security_csrf:symfony\\/security_csrf:v8.1.0:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security-csrf:v8.1.0:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security_csrf:v8.1.0:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:location:0:path",
-          "value": "/composer.lock"
-        }
-      ]
-    },
-    {
-      "bom-ref": "pkg:composer/symfony/security-http@v8.1.12?package-id=da9e1d34b5bf1790",
+      "bom-ref": "pkg:composer/symfony/security-http@v8.2.2?package-id=3f5b93027e4de2a3",
       "type": "library",
       "name": "symfony/security-http",
-      "version": "v8.1.12",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -7987,8 +7930,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/security-http:symfony\\/security-http:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/security-http@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/security-http:symfony\\/security-http:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/security-http@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8008,23 +7951,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security-http:symfony\\/security_http:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/security-http:symfony\\/security_http:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security_http:symfony\\/security-http:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/security_http:symfony\\/security-http:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security_http:symfony\\/security_http:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/security_http:symfony\\/security_http:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security-http:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security-http:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security_http:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/security:symfony\\/security_http:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -8033,10 +7976,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/serializer@v8.1.13?package-id=a02c3070175fbdec",
+      "bom-ref": "pkg:composer/symfony/serializer@v8.2.2?package-id=4559647e22648967",
       "type": "library",
       "name": "symfony/serializer",
-      "version": "v8.1.13",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -8044,8 +7987,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/serializer:symfony\\/serializer:v8.1.13:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/serializer@v8.1.13",
+      "cpe": "cpe:2.3:a:symfony\\/serializer:symfony\\/serializer:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/serializer@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8127,10 +8070,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/string@v8.2.0?package-id=0a7f33260f6d8797",
+      "bom-ref": "pkg:composer/symfony/string@v8.2.2?package-id=0f6bcc4fd02202f5",
       "type": "library",
       "name": "symfony/string",
-      "version": "v8.2.0",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -8138,8 +8081,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/string:symfony\\/string:v8.2.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/string@v8.2.0",
+      "cpe": "cpe:2.3:a:symfony\\/string:symfony\\/string:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/string@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8221,10 +8164,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/type-info@v8.2.0?package-id=ef7a179ba90a2f03",
+      "bom-ref": "pkg:composer/symfony/type-info@v8.2.1?package-id=6f59fb1e85d47935",
       "type": "library",
       "name": "symfony/type-info",
-      "version": "v8.2.0",
+      "version": "v8.2.1",
       "licenses": [
         {
           "license": {
@@ -8232,8 +8175,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/type-info:symfony\\/type-info:v8.2.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/type-info@v8.2.0",
+      "cpe": "cpe:2.3:a:symfony\\/type-info:symfony\\/type-info:v8.2.1:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/type-info@v8.2.1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8253,23 +8196,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/type-info:symfony\\/type_info:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/type-info:symfony\\/type_info:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/type_info:symfony\\/type-info:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/type_info:symfony\\/type-info:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/type_info:symfony\\/type_info:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/type_info:symfony\\/type_info:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/type:symfony\\/type-info:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/type:symfony\\/type-info:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/type:symfony\\/type_info:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/type:symfony\\/type_info:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -8278,10 +8221,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/uid@v8.1.9?package-id=3039f829ad67a150",
+      "bom-ref": "pkg:composer/symfony/uid@v8.2.1?package-id=d796efe578e3c1c8",
       "type": "library",
       "name": "symfony/uid",
-      "version": "v8.1.9",
+      "version": "v8.2.1",
       "licenses": [
         {
           "license": {
@@ -8289,8 +8232,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/uid:symfony\\/uid:v8.1.9:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/uid@v8.1.9",
+      "cpe": "cpe:2.3:a:symfony\\/uid:symfony\\/uid:v8.2.1:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/uid@v8.2.1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8315,10 +8258,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/validator@v8.1.13?package-id=e965a5333eb44501",
+      "bom-ref": "pkg:composer/symfony/validator@v8.2.2?package-id=15856265a0c2fdce",
       "type": "library",
       "name": "symfony/validator",
-      "version": "v8.1.13",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -8326,8 +8269,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/validator:symfony\\/validator:v8.1.13:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/validator@v8.1.13",
+      "cpe": "cpe:2.3:a:symfony\\/validator:symfony\\/validator:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/validator@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8352,10 +8295,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/var-dumper@v8.1.12?package-id=3301aab6839c6b1f",
+      "bom-ref": "pkg:composer/symfony/var-dumper@v8.2.1?package-id=9ab2ba7a81b84c08",
       "type": "library",
       "name": "symfony/var-dumper",
-      "version": "v8.1.12",
+      "version": "v8.2.1",
       "licenses": [
         {
           "license": {
@@ -8363,8 +8306,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/var-dumper:symfony\\/var-dumper:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/var-dumper@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/var-dumper:symfony\\/var-dumper:v8.2.1:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/var-dumper@v8.2.1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8384,23 +8327,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/var-dumper:symfony\\/var_dumper:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/var-dumper:symfony\\/var_dumper:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/var_dumper:symfony\\/var-dumper:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/var_dumper:symfony\\/var-dumper:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/var_dumper:symfony\\/var_dumper:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/var_dumper:symfony\\/var_dumper:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/var:symfony\\/var-dumper:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/var:symfony\\/var-dumper:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/var:symfony\\/var_dumper:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/var:symfony\\/var_dumper:v8.2.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -8409,10 +8352,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/var-exporter@v8.2.0?package-id=0e6f5a65f9d9a454",
+      "bom-ref": "pkg:composer/symfony/var-exporter@v8.2.2?package-id=a4d3569a6f927411",
       "type": "library",
       "name": "symfony/var-exporter",
-      "version": "v8.2.0",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -8420,8 +8363,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/var-exporter:symfony\\/var-exporter:v8.2.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/var-exporter@v8.2.0",
+      "cpe": "cpe:2.3:a:symfony\\/var-exporter:symfony\\/var-exporter:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/var-exporter@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8441,23 +8384,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/var-exporter:symfony\\/var_exporter:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/var-exporter:symfony\\/var_exporter:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/var_exporter:symfony\\/var-exporter:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/var_exporter:symfony\\/var-exporter:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/var_exporter:symfony\\/var_exporter:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/var_exporter:symfony\\/var_exporter:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/var:symfony\\/var-exporter:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/var:symfony\\/var-exporter:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/var:symfony\\/var_exporter:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/var:symfony\\/var_exporter:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -8466,10 +8409,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/web-link@v8.2.0?package-id=15e10103c17def23",
+      "bom-ref": "pkg:composer/symfony/web-link@v8.2.2?package-id=6807c22fc65c5598",
       "type": "library",
       "name": "symfony/web-link",
-      "version": "v8.2.0",
+      "version": "v8.2.2",
       "licenses": [
         {
           "license": {
@@ -8477,8 +8420,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/web-link:symfony\\/web-link:v8.2.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/web-link@v8.2.0",
+      "cpe": "cpe:2.3:a:symfony\\/web-link:symfony\\/web-link:v8.2.2:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/web-link@v8.2.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8498,23 +8441,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/web-link:symfony\\/web_link:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/web-link:symfony\\/web_link:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/web_link:symfony\\/web-link:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/web_link:symfony\\/web-link:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/web_link:symfony\\/web_link:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/web_link:symfony\\/web_link:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/web:symfony\\/web-link:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/web:symfony\\/web-link:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/web:symfony\\/web_link:v8.2.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/web:symfony\\/web_link:v8.2.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -8709,10 +8652,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/webmozart/assert@2.5.1?package-id=f5aaf1f133052f80",
+      "bom-ref": "pkg:composer/webmozart/assert@2.6.0?package-id=3846a7ee1961c9c8",
       "type": "library",
       "name": "webmozart/assert",
-      "version": "2.5.1",
+      "version": "2.6.0",
       "licenses": [
         {
           "license": {
@@ -8720,8 +8663,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:webmozart\\/assert:webmozart\\/assert:2.5.1:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/webmozart/assert@2.5.1",
+      "cpe": "cpe:2.3:a:webmozart\\/assert:webmozart\\/assert:2.6.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/webmozart/assert@2.6.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8746,10 +8689,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/webonyx/graphql-php@v15.44.3?package-id=21b0e50e7e95831f",
+      "bom-ref": "pkg:composer/webonyx/graphql-php@v15.53.0?package-id=6d955d63344000a9",
       "type": "library",
       "name": "webonyx/graphql-php",
-      "version": "v15.44.3",
+      "version": "v15.53.0",
       "licenses": [
         {
           "license": {
@@ -8757,8 +8700,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:webonyx\\/graphql-php:webonyx\\/graphql-php:v15.44.3:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/webonyx/graphql-php@v15.44.3",
+      "cpe": "cpe:2.3:a:webonyx\\/graphql-php:webonyx\\/graphql-php:v15.53.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/webonyx/graphql-php@v15.53.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8778,23 +8721,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:webonyx\\/graphql-php:webonyx\\/graphql_php:v15.44.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:webonyx\\/graphql-php:webonyx\\/graphql_php:v15.53.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:webonyx\\/graphql_php:webonyx\\/graphql-php:v15.44.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:webonyx\\/graphql_php:webonyx\\/graphql-php:v15.53.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:webonyx\\/graphql_php:webonyx\\/graphql_php:v15.44.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:webonyx\\/graphql_php:webonyx\\/graphql_php:v15.53.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:webonyx\\/graphql:webonyx\\/graphql-php:v15.44.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:webonyx\\/graphql:webonyx\\/graphql-php:v15.53.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:webonyx\\/graphql:webonyx\\/graphql_php:v15.44.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:webonyx\\/graphql:webonyx\\/graphql_php:v15.53.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -8842,7 +8785,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8857,7 +8800,7 @@
     {
       "bom-ref": "32613741646b9bd0",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/backport.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/backport.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8872,7 +8815,7 @@
     {
       "bom-ref": "4260212f7c4181cb",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/check-js-libraries.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/check-js-libraries.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8887,22 +8830,22 @@
     {
       "bom-ref": "5e19ea2e1f9dfee4",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/codeql-analysis.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/codeql-analysis.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "935b2cbb146700abb7310a470a3631922c51dbdc"
+          "content": "c29815b49016d98d0fa2784057dd6d8e0b90461d"
         },
         {
           "alg": "SHA-256",
-          "content": "4e23a57e247e7ea0cf6e328f2775ddef17a578055a0824dab9dba71f8faced82"
+          "content": "9ea0696f5166dca20228107f5fec30df6e6e7ef08e4be7d5a9de52fbebc5fc87"
         }
       ]
     },
     {
       "bom-ref": "91737144fffc2b39",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/docs-preview.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/docs-preview.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8917,7 +8860,7 @@
     {
       "bom-ref": "63d1046ff1e32645",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/docs.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/docs.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8932,7 +8875,7 @@
     {
       "bom-ref": "dc9bdc1a84992eac",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/install-with-prefix.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/install-with-prefix.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8947,7 +8890,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8962,7 +8905,7 @@
     {
       "bom-ref": "2b9cd2e1848dea3c",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/merge-on-green.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/merge-on-green.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8977,7 +8920,7 @@
     {
       "bom-ref": "e1e2bba7dd1b17e6",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/pest.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/pest.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8992,7 +8935,7 @@
     {
       "bom-ref": "2f9a4ebf9db35197",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/phpdoc.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/phpdoc.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9007,7 +8950,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9022,7 +8965,7 @@
     {
       "bom-ref": "f298c210d58e23d6",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/refresh-shards.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/refresh-shards.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9037,7 +8980,7 @@
     {
       "bom-ref": "0460b1143f7fe2c1",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/release-build.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/release-build.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9052,7 +8995,7 @@
     {
       "bom-ref": "8a94ac50b5062d56",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/security-php.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/security-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9067,7 +9010,7 @@
     {
       "bom-ref": "f3ef676f82c38977",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/storage-remote.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/storage-remote.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9082,7 +9025,7 @@
     {
       "bom-ref": "17bee73d399623a9",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/sync-l10n-repo.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/sync-l10n-repo.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9097,7 +9040,7 @@
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9112,7 +9055,7 @@
     {
       "bom-ref": "4c6138ad0b6769b5",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/.github/workflows/update-js-libraries.yml",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/.github/workflows/update-js-libraries.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9127,30 +9070,30 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/composer.lock",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "cb8f8a5db3fc2f4b84bd56e2713776112ca0b06e"
+          "content": "86738056b93799b72ae2246846b8856df29e8ca5"
         },
         {
           "alg": "SHA-256",
-          "content": "f4b0aaa1d71dd620317db290acb8e74b8a2e7ea2e10f4035c44f4050240924a5"
+          "content": "436b31cb53104da992d4a9fa389c46e5b65c160e6683a1adf9582e13ca3b4aa6"
         }
       ]
     },
     {
       "bom-ref": "fd71c2238fc07657",
       "type": "file",
-      "name": "/tmp/tmp.4jnexOmbMW/maho-default/package-lock.json",
+      "name": "/tmp/tmp.grquF2dVvG/maho-default/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "d3caa2ec4521025985048a5af2b0128140af758b"
+          "content": "33b5336411e1b5b6125ddfee685a66c3014b70e1"
         },
         {
           "alg": "SHA-256",
-          "content": "b70e2850ab190025704129b4ed48d6b218a6ae77a1caea1ecc433fb04b01b9a6"
+          "content": "5f577f94e493297cb2e3e003e56615d97eb94c6eb0f1bc20acbc685905081604"
         }
       ]
     }
