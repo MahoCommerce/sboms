@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:0a03bd47-1424-4f1b-9676-e8cc80d47838",
+  "serialNumber": "urn:uuid:a1e2477e-8cfa-4b18-bbfc-c1f198241843",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-18T08:59:25Z",
+    "timestamp": "2026-12-19T08:47:20Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "b07d79f4a8b428cf",
+      "bom-ref": "f9c9b2200df4228b",
       "type": "file",
       "name": "module-mcrypt-compat",
       "version": "main",
@@ -80,7 +80,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.BMpTiVLlcI/module-mcrypt-compat-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.NDO2GVj3xa/module-mcrypt-compat-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",

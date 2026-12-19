@@ -1,0 +1,23 @@
+{
+  "repo": "maho",
+  "ref": "26.11.4",
+  "reuse_spec_version": "3.3",
+  "summary": {
+    "used_licenses": [
+      "AFL-3.0",
+      "MIT",
+      "OSL-3.0"
+    ],
+    "files_total": 7874,
+    "files_with_copyright_info": 7443,
+    "files_with_licensing_info": 7437,
+    "compliant": false
+  },
+  "license_file_counts": {
+    "AFL-3.0": 1172,
+    "MIT": 8,
+    "OSL-3.0": 6258,
+    "OSL-3.0')": 1,
+    "OSL-3.0',": 1
+  }
+}

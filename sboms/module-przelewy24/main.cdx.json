@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:5bea265b-69db-4883-9ea3-f0e4cbf81fa5",
+  "serialNumber": "urn:uuid:b72c831f-1aeb-4d8e-9b74-0ed7f58026f2",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-18T08:59:30Z",
+    "timestamp": "2026-12-19T08:47:26Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "fc125644f3f57f79",
+      "bom-ref": "4f7ecd7a61c41ec5",
       "type": "file",
       "name": "module-przelewy24",
       "version": "main",
@@ -398,7 +398,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.BMpTiVLlcI/module-przelewy24-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.NDO2GVj3xa/module-przelewy24-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -413,7 +413,7 @@
     {
       "bom-ref": "d422de945bf18b46",
       "type": "file",
-      "name": "/tmp/tmp.BMpTiVLlcI/module-przelewy24-default/.github/workflows/composer.yml",
+      "name": "/tmp/tmp.NDO2GVj3xa/module-przelewy24-default/.github/workflows/composer.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -428,7 +428,7 @@
     {
       "bom-ref": "ca67cce3ff943159",
       "type": "file",
-      "name": "/tmp/tmp.BMpTiVLlcI/module-przelewy24-default/.github/workflows/line-endings.yml",
+      "name": "/tmp/tmp.NDO2GVj3xa/module-przelewy24-default/.github/workflows/line-endings.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -443,7 +443,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.BMpTiVLlcI/module-przelewy24-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.NDO2GVj3xa/module-przelewy24-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -458,7 +458,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.BMpTiVLlcI/module-przelewy24-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.NDO2GVj3xa/module-przelewy24-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -473,7 +473,7 @@
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.BMpTiVLlcI/module-przelewy24-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.NDO2GVj3xa/module-przelewy24-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -488,7 +488,7 @@
     {
       "bom-ref": "5681d4ed4a932be8",
       "type": "file",
-      "name": "/tmp/tmp.BMpTiVLlcI/module-przelewy24-default/.github/workflows/syntax-xml.yml",
+      "name": "/tmp/tmp.NDO2GVj3xa/module-przelewy24-default/.github/workflows/syntax-xml.yml",
       "hashes": [
         {
           "alg": "SHA-1",
