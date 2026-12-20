@@ -1,6 +1,6 @@
 # Vulnerability Report
 
-_Last updated: 2026-12-19 08:51 UTC_
+_Last updated: 2026-12-20 08:56 UTC_
 
 Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by Grype and Trivy. Only vulnerabilities with an upstream fix available are included. Per-repo JSON with the full finding detail is in [`vulns/`](vulns/).
 
@@ -12,10 +12,10 @@ Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by 
 | `directory-data` | — | — | — | — | — | — |
 | `docker-images` | — | — | — | — | — | — |
 | `icons` | — | — | — | — | — | — |
-| `infrastructure` | — | — | — | — | — | 9 |
+| `infrastructure` | — | — | — | — | — | — |
 | `maho` | — | — | — | — | — | — |
 | `maho-composer-patches` | — | — | — | — | — | — |
-| `maho-composer-plugin` | — | — | — | — | — | 3 |
+| `maho-composer-plugin` | — | — | — | — | — | — |
 | `maho-l10n` | — | — | — | — | — | — |
 | `maho-phpstan-plugin` | — | — | — | — | — | — |
 | `maho-sample-data` | — | — | — | — | — | — |
@@ -32,9 +32,9 @@ Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by 
 | `module-taler` | — | — | — | — | — | — |
 | `module-template` | — | — | — | — | — | — |
 | `phpstorm` | — | — | — | — | — | — |
-| `vscode` | — | — | 2 | — | — | — |
+| `vscode` | — | — | — | — | — | — |
 | `zed` | — | — | — | — | — | — |
-| **Total** | — | — | **2** | — | — | **12** |
+| **Total** | — | — | — | — | — | — |
 
 ## Critical findings
 

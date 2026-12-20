@@ -1,33 +1,4 @@
 {
-  "summary": {
-    "Medium": 2
-  },
-  "findings": [
-    {
-      "cve": "CVE-2026-137201",
-      "package": "semver",
-      "version": "7.8.5",
-      "purl": "pkg:npm/semver@7.8.5",
-      "severity": "Medium",
-      "fixed_in": [
-        "5.7.3, 6.3.2, 7.8.6"
-      ],
-      "sources": [
-        "trivy"
-      ]
-    },
-    {
-      "cve": "GHSA-rfgr-cjwv-66j6",
-      "package": "semver",
-      "version": "7.8.5",
-      "purl": "pkg:npm/semver@7.8.5",
-      "severity": "Medium",
-      "fixed_in": [
-        "7.8.6"
-      ],
-      "sources": [
-        "grype"
-      ]
-    }
-  ]
+  "summary": {},
+  "findings": []
 }
