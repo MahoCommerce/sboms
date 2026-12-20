@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:1fa4fccb-de8a-4732-bde6-0202716a0fc2",
+  "serialNumber": "urn:uuid:6c825eaf-aacc-403b-adb3-53532e30e34b",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-19T08:47:35Z",
+    "timestamp": "2026-12-20T08:52:51Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "1a836fcb76eefcc4",
+      "bom-ref": "a25e2fb8844f5755",
       "type": "file",
       "name": "vscode",
       "version": "main",
@@ -463,10 +463,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:npm/semver@7.8.5?package-id=5608119288d9a2b6",
+      "bom-ref": "pkg:npm/semver@7.8.6?package-id=0be4804fb6e23f3b",
       "type": "library",
       "name": "semver",
-      "version": "7.8.5",
+      "version": "7.8.6",
       "licenses": [
         {
           "license": {
@@ -474,8 +474,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:npmjs:semver:7.8.5:*:*:*:*:node.js:*:*",
-      "purl": "pkg:npm/semver@7.8.5",
+      "cpe": "cpe:2.3:a:npmjs:semver:7.8.6:*:*:*:*:node.js:*:*",
+      "purl": "pkg:npm/semver@7.8.6",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -835,7 +835,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.NDO2GVj3xa/vscode-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.KxhW7SiN9g/vscode-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -850,7 +850,7 @@
     {
       "bom-ref": "7561d461b00ff11d",
       "type": "file",
-      "name": "/tmp/tmp.NDO2GVj3xa/vscode-default/.github/workflows/ci.yml",
+      "name": "/tmp/tmp.KxhW7SiN9g/vscode-default/.github/workflows/ci.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -865,7 +865,7 @@
     {
       "bom-ref": "cc210d8a1a5f5704",
       "type": "file",
-      "name": "/tmp/tmp.NDO2GVj3xa/vscode-default/.github/workflows/release.yml",
+      "name": "/tmp/tmp.KxhW7SiN9g/vscode-default/.github/workflows/release.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -880,15 +880,15 @@
     {
       "bom-ref": "fd71c2238fc07657",
       "type": "file",
-      "name": "/tmp/tmp.NDO2GVj3xa/vscode-default/package-lock.json",
+      "name": "/tmp/tmp.KxhW7SiN9g/vscode-default/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "277e2ccd7905dc911c60a2f27e0edb4daed95c0f"
+          "content": "edc63041c1d8857873f200cf935edc5655207fe8"
         },
         {
           "alg": "SHA-256",
-          "content": "0e2bcb9edec777ed7ed5e36d9ed2c1494aeab78ddb9eba23adacb4d1f16deb2d"
+          "content": "28adb5518887c6ce34b31ce4e48b6567c90d2de6cbb595abf875e155771a3348"
         }
       ]
     }
@@ -917,7 +917,7 @@
       "ref": "pkg:npm/vscode-languageclient@12.0.0?package-id=dbf6582ecb9e9429",
       "dependsOn": [
         "pkg:npm/minimatch@11.0.10?package-id=c4c77e3031f5bc28",
-        "pkg:npm/semver@7.8.5?package-id=5608119288d9a2b6",
+        "pkg:npm/semver@7.8.6?package-id=0be4804fb6e23f3b",
         "pkg:npm/vscode-languageserver-protocol@3.18.7?package-id=0483acd48729c4ec",
         "pkg:npm/vscode-languageserver-textdocument@1.0.16?package-id=6e59a87a5e58536c"
       ]
