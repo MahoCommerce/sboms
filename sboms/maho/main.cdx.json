@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:8484e033-5b20-4794-9951-8aa11a752aef",
+  "serialNumber": "urn:uuid:2e13f651-12c1-4726-b720-da07b8bf0abb",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-20T08:52:04Z",
+    "timestamp": "2026-12-21T09:53:37Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "40a76f0b244e5dba",
+      "bom-ref": "7faa3ee2b744bc9b",
       "type": "file",
       "name": "maho",
       "version": "main",
@@ -8785,7 +8785,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8800,7 +8800,7 @@
     {
       "bom-ref": "32613741646b9bd0",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/backport.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/backport.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8815,7 +8815,7 @@
     {
       "bom-ref": "4260212f7c4181cb",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/check-js-libraries.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/check-js-libraries.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8830,7 +8830,7 @@
     {
       "bom-ref": "5e19ea2e1f9dfee4",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/codeql-analysis.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/codeql-analysis.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8845,7 +8845,7 @@
     {
       "bom-ref": "91737144fffc2b39",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/docs-preview.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/docs-preview.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8860,7 +8860,7 @@
     {
       "bom-ref": "63d1046ff1e32645",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/docs.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/docs.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8875,7 +8875,7 @@
     {
       "bom-ref": "dc9bdc1a84992eac",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/install-with-prefix.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/install-with-prefix.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8890,7 +8890,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8905,7 +8905,7 @@
     {
       "bom-ref": "2b9cd2e1848dea3c",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/merge-on-green.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/merge-on-green.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8920,7 +8920,7 @@
     {
       "bom-ref": "e1e2bba7dd1b17e6",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/pest.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/pest.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8935,7 +8935,7 @@
     {
       "bom-ref": "2f9a4ebf9db35197",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/phpdoc.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/phpdoc.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8950,7 +8950,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8965,7 +8965,7 @@
     {
       "bom-ref": "f298c210d58e23d6",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/refresh-shards.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/refresh-shards.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8980,7 +8980,7 @@
     {
       "bom-ref": "0460b1143f7fe2c1",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/release-build.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/release-build.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8995,7 +8995,7 @@
     {
       "bom-ref": "8a94ac50b5062d56",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/security-php.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/security-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9010,7 +9010,7 @@
     {
       "bom-ref": "f3ef676f82c38977",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/storage-remote.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/storage-remote.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9025,7 +9025,7 @@
     {
       "bom-ref": "17bee73d399623a9",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/sync-l10n-repo.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/sync-l10n-repo.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9040,7 +9040,7 @@
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9055,7 +9055,7 @@
     {
       "bom-ref": "4c6138ad0b6769b5",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/.github/workflows/update-js-libraries.yml",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/.github/workflows/update-js-libraries.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9070,22 +9070,22 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/composer.lock",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "1cd3d419daf766235290d073af3aecf074d30d57"
+          "content": "aee1f039b4ffdb05978d0f8f373a1df546a06878"
         },
         {
           "alg": "SHA-256",
-          "content": "e2c89d6d19852e2b8f7f1e671e2059719a4d87d80071c4cd87e9beb37f515e65"
+          "content": "ba996676784c7b7f43bdcc3273264903bc1e6eff0c732ecc21fa0443e3964c6f"
         }
       ]
     },
     {
       "bom-ref": "fd71c2238fc07657",
       "type": "file",
-      "name": "/tmp/tmp.KxhW7SiN9g/maho-default/package-lock.json",
+      "name": "/tmp/tmp.IrRMsH3T4l/maho-default/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",
