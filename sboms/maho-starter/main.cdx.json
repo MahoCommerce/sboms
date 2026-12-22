@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:2c6b5490-28ea-42ca-805e-5b4ef2386d79",
+  "serialNumber": "urn:uuid:64e3441d-0bac-4acf-b3ad-e8d0f9d78543",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-21T09:53:55Z",
+    "timestamp": "2026-12-22T09:41:51Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "2668f6d6d6603ee1",
+      "bom-ref": "be7f1413f326a7a4",
       "type": "file",
       "name": "maho-starter",
       "version": "main",
@@ -78,7 +78,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.IrRMsH3T4l/maho-starter-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.9N0xISxsWZ/maho-starter-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
