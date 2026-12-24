@@ -1,6 +1,6 @@
 # Vulnerability Report
 
-_Last updated: 2026-12-23 09:26 UTC_
+_Last updated: 2026-12-24 09:44 UTC_
 
 Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by Grype and Trivy. Only vulnerabilities with an upstream fix available are included. Per-repo JSON with the full finding detail is in [`vulns/`](vulns/).
 
