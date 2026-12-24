@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:4cf0ac73-b949-42d4-8f1a-5c4fa3a47f53",
+  "serialNumber": "urn:uuid:569a2d27-86c0-48e6-847e-4bf1361f8b34",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-23T09:21:36Z",
+    "timestamp": "2026-12-24T09:40:23Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "f57e5616bc57b2c2",
+      "bom-ref": "f95338d8292bc9e6",
       "type": "file",
       "name": "maho",
       "version": "main",
@@ -1673,10 +1673,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/altcha-org/altcha@v2.4.0?package-id=258ca72f8bb43c47",
+      "bom-ref": "pkg:composer/altcha-org/altcha@v2.5.0?package-id=71d71099ac53f328",
       "type": "library",
       "name": "altcha-org/altcha",
-      "version": "v2.4.0",
+      "version": "v2.5.0",
       "licenses": [
         {
           "license": {
@@ -1684,8 +1684,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:altcha-org\\/altcha:altcha-org\\/altcha:v2.4.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/altcha-org/altcha@v2.4.0",
+      "cpe": "cpe:2.3:a:altcha-org\\/altcha:altcha-org\\/altcha:v2.5.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/altcha-org/altcha@v2.5.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -1705,23 +1705,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:altcha-org\\/altcha:altcha_org\\/altcha:v2.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:altcha-org\\/altcha:altcha_org\\/altcha:v2.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:altcha_org\\/altcha:altcha-org\\/altcha:v2.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:altcha_org\\/altcha:altcha-org\\/altcha:v2.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:altcha_org\\/altcha:altcha_org\\/altcha:v2.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:altcha_org\\/altcha:altcha_org\\/altcha:v2.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:altcha:altcha-org\\/altcha:v2.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:altcha:altcha-org\\/altcha:v2.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:altcha:altcha_org\\/altcha:v2.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:altcha:altcha_org\\/altcha:v2.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -2713,12 +2713,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/github/codeql-action@v4.39.6?package-id=99563d15f83f297f#analyze",
+      "bom-ref": "pkg:github/github/codeql-action@v4.39.7?package-id=5afcc3e48a2436f9#analyze",
       "type": "library",
       "name": "github/codeql-action/analyze",
-      "version": "v4.39.6",
-      "cpe": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql-action\\/analyze:v4.39.6:*:*:*:*:*:*:*",
-      "purl": "pkg:github/github/codeql-action@v4.39.6#analyze",
+      "version": "v4.39.7",
+      "cpe": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql-action\\/analyze:v4.39.7:*:*:*:*:*:*:*",
+      "purl": "pkg:github/github/codeql-action@v4.39.7#analyze",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -2734,23 +2734,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql_action\\/analyze:v4.39.6:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql_action\\/analyze:v4.39.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql-action\\/analyze:v4.39.6:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql-action\\/analyze:v4.39.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql_action\\/analyze:v4.39.6:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql_action\\/analyze:v4.39.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/analyze:v4.39.6:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/analyze:v4.39.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/analyze:v4.39.6:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/analyze:v4.39.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -2759,12 +2759,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/github/codeql-action@v4.39.6?package-id=7cc08fab42b7e4f3#init",
+      "bom-ref": "pkg:github/github/codeql-action@v4.39.7?package-id=4492d0ac764f5e8b#init",
       "type": "library",
       "name": "github/codeql-action/init",
-      "version": "v4.39.6",
-      "cpe": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql-action\\/init:v4.39.6:*:*:*:*:*:*:*",
-      "purl": "pkg:github/github/codeql-action@v4.39.6#init",
+      "version": "v4.39.7",
+      "cpe": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql-action\\/init:v4.39.7:*:*:*:*:*:*:*",
+      "purl": "pkg:github/github/codeql-action@v4.39.7#init",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -2780,23 +2780,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql_action\\/init:v4.39.6:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql_action\\/init:v4.39.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql-action\\/init:v4.39.6:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql-action\\/init:v4.39.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql_action\\/init:v4.39.6:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql_action\\/init:v4.39.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/init:v4.39.6:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/init:v4.39.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/init:v4.39.6:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/init:v4.39.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -2879,12 +2879,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/korthout/backport-action@v5.0.0?package-id=508b941473ebc2af",
+      "bom-ref": "pkg:github/korthout/backport-action@v5.1.0?package-id=75561a0a3af80d90",
       "type": "library",
       "name": "korthout/backport-action",
-      "version": "v5.0.0",
-      "cpe": "cpe:2.3:a:korthout\\/backport-action:korthout\\/backport-action:v5.0.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/korthout/backport-action@v5.0.0",
+      "version": "v5.1.0",
+      "cpe": "cpe:2.3:a:korthout\\/backport-action:korthout\\/backport-action:v5.1.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/korthout/backport-action@v5.1.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -2900,23 +2900,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:korthout\\/backport-action:korthout\\/backport_action:v5.0.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:korthout\\/backport-action:korthout\\/backport_action:v5.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:korthout\\/backport_action:korthout\\/backport-action:v5.0.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:korthout\\/backport_action:korthout\\/backport-action:v5.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:korthout\\/backport_action:korthout\\/backport_action:v5.0.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:korthout\\/backport_action:korthout\\/backport_action:v5.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:korthout\\/backport:korthout\\/backport-action:v5.0.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:korthout\\/backport:korthout\\/backport-action:v5.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:korthout\\/backport:korthout\\/backport_action:v5.0.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:korthout\\/backport:korthout\\/backport_action:v5.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -3513,10 +3513,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/mahocommerce/icons@3.56.0?package-id=5d6ce92395787c6c",
+      "bom-ref": "pkg:composer/mahocommerce/icons@3.59.0?package-id=cd434c4c40ed66c1",
       "type": "library",
       "name": "mahocommerce/icons",
-      "version": "3.56.0",
+      "version": "3.59.0",
       "licenses": [
         {
           "license": {
@@ -3524,8 +3524,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:mahocommerce\\/icons:mahocommerce\\/icons:3.56.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/mahocommerce/icons@3.56.0",
+      "cpe": "cpe:2.3:a:mahocommerce\\/icons:mahocommerce\\/icons:3.59.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/mahocommerce/icons@3.59.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -3791,10 +3791,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/monolog/monolog@3.13.0?package-id=7678e1a01239f78b",
+      "bom-ref": "pkg:composer/monolog/monolog@3.14.0?package-id=1875c7e2e7e1318b",
       "type": "library",
       "name": "monolog/monolog",
-      "version": "3.13.0",
+      "version": "3.14.0",
       "licenses": [
         {
           "license": {
@@ -3802,8 +3802,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:monolog\\/monolog:monolog\\/monolog:3.13.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/monolog/monolog@3.13.0",
+      "cpe": "cpe:2.3:a:monolog\\/monolog:monolog\\/monolog:3.14.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/monolog/monolog@3.14.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8785,7 +8785,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8800,22 +8800,22 @@
     {
       "bom-ref": "32613741646b9bd0",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/backport.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/backport.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "9c977d13ac5be67f19c52b57b5993a271d4fe787"
+          "content": "b34c40e186cf4c5b006c1b8eb7a18342f355ef43"
         },
         {
           "alg": "SHA-256",
-          "content": "3e81a61e5fb0caa2218e124131873c0f1e0bccf191c66cbd97b31c48069e0878"
+          "content": "733f3fe8049d216b1476c1fd30b4e79bc166410c72ffb91cfc557c9adc590c67"
         }
       ]
     },
     {
       "bom-ref": "4260212f7c4181cb",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/check-js-libraries.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/check-js-libraries.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8830,22 +8830,22 @@
     {
       "bom-ref": "5e19ea2e1f9dfee4",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/codeql-analysis.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/codeql-analysis.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "c29815b49016d98d0fa2784057dd6d8e0b90461d"
+          "content": "7f6bd4c89aa12f7bf83723de2e2dd85ff0656939"
         },
         {
           "alg": "SHA-256",
-          "content": "9ea0696f5166dca20228107f5fec30df6e6e7ef08e4be7d5a9de52fbebc5fc87"
+          "content": "bf5955cddcfc1fb2d1a538fe92800fab18bfc24c85692e15c0dad6a8970ad1a0"
         }
       ]
     },
     {
       "bom-ref": "91737144fffc2b39",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/docs-preview.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/docs-preview.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8860,7 +8860,7 @@
     {
       "bom-ref": "63d1046ff1e32645",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/docs.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/docs.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8875,7 +8875,7 @@
     {
       "bom-ref": "dc9bdc1a84992eac",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/install-with-prefix.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/install-with-prefix.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8890,7 +8890,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8905,7 +8905,7 @@
     {
       "bom-ref": "2b9cd2e1848dea3c",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/merge-on-green.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/merge-on-green.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8920,7 +8920,7 @@
     {
       "bom-ref": "e1e2bba7dd1b17e6",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/pest.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/pest.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8935,7 +8935,7 @@
     {
       "bom-ref": "2f9a4ebf9db35197",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/phpdoc.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/phpdoc.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8950,7 +8950,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8965,7 +8965,7 @@
     {
       "bom-ref": "f298c210d58e23d6",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/refresh-shards.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/refresh-shards.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8980,7 +8980,7 @@
     {
       "bom-ref": "0460b1143f7fe2c1",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/release-build.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/release-build.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8995,7 +8995,7 @@
     {
       "bom-ref": "8a94ac50b5062d56",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/security-php.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/security-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9010,7 +9010,7 @@
     {
       "bom-ref": "f3ef676f82c38977",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/storage-remote.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/storage-remote.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9025,7 +9025,7 @@
     {
       "bom-ref": "17bee73d399623a9",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/sync-l10n-repo.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/sync-l10n-repo.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9040,7 +9040,7 @@
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9055,7 +9055,7 @@
     {
       "bom-ref": "4c6138ad0b6769b5",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/.github/workflows/update-js-libraries.yml",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/.github/workflows/update-js-libraries.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9070,30 +9070,30 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/composer.lock",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "aee1f039b4ffdb05978d0f8f373a1df546a06878"
+          "content": "e2dac4397a5fd38486ec3142ec4db9a367d06f6f"
         },
         {
           "alg": "SHA-256",
-          "content": "ba996676784c7b7f43bdcc3273264903bc1e6eff0c732ecc21fa0443e3964c6f"
+          "content": "1e4fb4f0ecadc131b3e458dda20c1fff656cd65938e7c623d40c8736ec248d58"
         }
       ]
     },
     {
       "bom-ref": "fd71c2238fc07657",
       "type": "file",
-      "name": "/tmp/tmp.XuMnlMad3V/maho-default/package-lock.json",
+      "name": "/tmp/tmp.CYtCAh4d2G/maho-default/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "33b5336411e1b5b6125ddfee685a66c3014b70e1"
+          "content": "064a6f7ec5f7fa6f452e62c4c2f21cc7ff07da6b"
         },
         {
           "alg": "SHA-256",
-          "content": "5f577f94e493297cb2e3e003e56615d97eb94c6eb0f1bc20acbc685905081604"
+          "content": "7f984babaa01c9a7ae2905c1ca8df411f3fb7c15554a3c86cc47c489d3aed026"
         }
       ]
     }
