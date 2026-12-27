@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:de6596e7-40e5-4574-8d58-1f440b174b24",
+  "serialNumber": "urn:uuid:326f35be-7966-458f-91d9-33f05fd7b019",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-26T09:15:12Z",
+    "timestamp": "2026-12-27T09:39:31Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "c9f3c2407afcab43",
+      "bom-ref": "26b69c81656bc633",
       "type": "file",
       "name": "module-taler",
       "version": "main",
@@ -491,12 +491,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=6e09cfaeebc11996",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=4f0667efbd821c4a",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -512,23 +512,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -537,12 +537,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=3a94d546b21df290",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=7f3671ee6d98f29c",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -558,23 +558,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -583,12 +583,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=ef3908a9b2c6d1d0",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=f4f5f009de5976c1",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -604,23 +604,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -629,12 +629,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=0360a33381adcf8e",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=a1fe81a7af9e1c53",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -650,23 +650,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -677,7 +677,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.ajCJSoekNt/module-taler-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -692,7 +692,7 @@
     {
       "bom-ref": "d422de945bf18b46",
       "type": "file",
-      "name": "/tmp/tmp.ajCJSoekNt/module-taler-default/.github/workflows/composer.yml",
+      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/composer.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -707,7 +707,7 @@
     {
       "bom-ref": "ca67cce3ff943159",
       "type": "file",
-      "name": "/tmp/tmp.ajCJSoekNt/module-taler-default/.github/workflows/line-endings.yml",
+      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/line-endings.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -722,52 +722,52 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.ajCJSoekNt/module-taler-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "ad4b616aff85dfc9ee50c7d974d761712dbfcb0e"
+          "content": "5a5ae71317bba175a9c667934b98ce01a05b19ce"
         },
         {
           "alg": "SHA-256",
-          "content": "13752240bceac3c26b28f6c06347a633350e1a0eb986320958bcf52e2ae6ab24"
+          "content": "a504faba63f2868049054d7a66f91b3e700c54d7d239d6a1f6a2975a34bd3cde"
         }
       ]
     },
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.ajCJSoekNt/module-taler-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "031cb1aded6d57ec3a624f70187abd984adf71ee"
+          "content": "79350c4e0c6ed6322a8b7e9738e2a73131879067"
         },
         {
           "alg": "SHA-256",
-          "content": "ff0032c8c845dfc202af993b3ad948011735f996a829c0e230f91c98e46562e6"
+          "content": "ca0273df0a799a4133006792f6186514addee01f24a6e56e0ae1c5e6ab581d6c"
         }
       ]
     },
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.ajCJSoekNt/module-taler-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "693f372e1f2a7988e2cf4a87faa4aa952a0f7e82"
+          "content": "97a47cf4e88cafa63dba5ab2c6ae59c946cd5b45"
         },
         {
           "alg": "SHA-256",
-          "content": "fd0ced713fd82d4c69372ba2fdd036bea062d4b46cd6255e315dd3a5250b8088"
+          "content": "cecf0936d1b5876e6fb58647fa1a621c42529842e1bae3a950dc431babbeac77"
         }
       ]
     },
     {
       "bom-ref": "5681d4ed4a932be8",
       "type": "file",
-      "name": "/tmp/tmp.ajCJSoekNt/module-taler-default/.github/workflows/syntax-xml.yml",
+      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/syntax-xml.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -782,22 +782,22 @@
     {
       "bom-ref": "9b0927f24570d5cb",
       "type": "file",
-      "name": "/tmp/tmp.ajCJSoekNt/module-taler-default/.github/workflows/tests.yml",
+      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/tests.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "fbe023cac53e62b80b84a4d5259453c1ed35345e"
+          "content": "0de74658fa0d69db3645ac73bdbe22c4d163b254"
         },
         {
           "alg": "SHA-256",
-          "content": "b9bb136ec577e5e9a37ef3274bc3ba0b7a865ae8f6556f54b4d52bbbb3121cfc"
+          "content": "6a6368e11b6e8fbf4efc3430b4d34c2d820bd51a3ffea662587a0290ef882011"
         }
       ]
     },
     {
       "bom-ref": "6d377a5f48c30dea",
       "type": "file",
-      "name": "/tmp/tmp.ajCJSoekNt/module-taler-default/tests/Browser/package-lock.json",
+      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/tests/Browser/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",
