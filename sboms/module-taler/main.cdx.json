@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:326f35be-7966-458f-91d9-33f05fd7b019",
+  "serialNumber": "urn:uuid:ad5c44de-be64-4c12-b35d-10888b26a8f8",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-27T09:39:31Z",
+    "timestamp": "2026-12-28T10:37:35Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "26b69c81656bc633",
+      "bom-ref": "7d69bf6e7556e2f7",
       "type": "file",
       "name": "module-taler",
       "version": "main",
@@ -677,7 +677,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-taler-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -692,7 +692,7 @@
     {
       "bom-ref": "d422de945bf18b46",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/composer.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-taler-default/.github/workflows/composer.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -707,7 +707,7 @@
     {
       "bom-ref": "ca67cce3ff943159",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/line-endings.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-taler-default/.github/workflows/line-endings.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -722,52 +722,52 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-taler-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "5a5ae71317bba175a9c667934b98ce01a05b19ce"
+          "content": "87749c510d6e6f61c0a2c77774d2a02ef69ba43b"
         },
         {
           "alg": "SHA-256",
-          "content": "a504faba63f2868049054d7a66f91b3e700c54d7d239d6a1f6a2975a34bd3cde"
+          "content": "80b38385f9f10eb4a87bfc03c95068fad7d0354b626f0ac752029d19d845acdb"
         }
       ]
     },
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-taler-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "79350c4e0c6ed6322a8b7e9738e2a73131879067"
+          "content": "2a7efb30215b08b096f743082329417ad12d7d15"
         },
         {
           "alg": "SHA-256",
-          "content": "ca0273df0a799a4133006792f6186514addee01f24a6e56e0ae1c5e6ab581d6c"
+          "content": "011609d9db648e44c0121d744c2df30659ab651bab78b3ff4c35e9e73d463d59"
         }
       ]
     },
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-taler-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "97a47cf4e88cafa63dba5ab2c6ae59c946cd5b45"
+          "content": "3a34d8dc9f66e9663ef493172f3b96ee70e549aa"
         },
         {
           "alg": "SHA-256",
-          "content": "cecf0936d1b5876e6fb58647fa1a621c42529842e1bae3a950dc431babbeac77"
+          "content": "f58c8541f1cee6f56527f0d0eb8f415d98d0fac77795a81b0e784338e7be332a"
         }
       ]
     },
     {
       "bom-ref": "5681d4ed4a932be8",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/syntax-xml.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-taler-default/.github/workflows/syntax-xml.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -782,22 +782,22 @@
     {
       "bom-ref": "9b0927f24570d5cb",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/.github/workflows/tests.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-taler-default/.github/workflows/tests.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "0de74658fa0d69db3645ac73bdbe22c4d163b254"
+          "content": "9130ec349f23c3bebc090ee978f9d7946b341e01"
         },
         {
           "alg": "SHA-256",
-          "content": "6a6368e11b6e8fbf4efc3430b4d34c2d820bd51a3ffea662587a0290ef882011"
+          "content": "baedce574b5cb1b33a65dcf475b023d3254eb987ea687d8ae69e8817e3aa4ee9"
         }
       ]
     },
     {
       "bom-ref": "6d377a5f48c30dea",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-taler-default/tests/Browser/package-lock.json",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-taler-default/tests/Browser/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",

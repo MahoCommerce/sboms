@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:37eb752b-aebc-43f3-88a8-d99b6d7f0c68",
+  "serialNumber": "urn:uuid:09fdf8ef-f523-49b7-a519-193c0d6d0e9f",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-27T09:39:27Z",
+    "timestamp": "2026-12-28T10:37:31Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "31de0ae8698387f9",
+      "bom-ref": "4d9f6a147ac63b45",
       "type": "file",
       "name": "module-przelewy24",
       "version": "main",
@@ -398,7 +398,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-przelewy24-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-przelewy24-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -413,7 +413,7 @@
     {
       "bom-ref": "d422de945bf18b46",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-przelewy24-default/.github/workflows/composer.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-przelewy24-default/.github/workflows/composer.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -428,7 +428,7 @@
     {
       "bom-ref": "ca67cce3ff943159",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-przelewy24-default/.github/workflows/line-endings.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-przelewy24-default/.github/workflows/line-endings.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -443,52 +443,52 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-przelewy24-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-przelewy24-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "ad4b616aff85dfc9ee50c7d974d761712dbfcb0e"
+          "content": "b900f8bdbe6e3b9b29f0e100d0881bf40e13f6ac"
         },
         {
           "alg": "SHA-256",
-          "content": "13752240bceac3c26b28f6c06347a633350e1a0eb986320958bcf52e2ae6ab24"
+          "content": "0982dab7c53423fb31b3bb9b77d9dec31f96209af5a31826224d3f490f07cb0f"
         }
       ]
     },
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-przelewy24-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-przelewy24-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "031cb1aded6d57ec3a624f70187abd984adf71ee"
+          "content": "ee1a2ab138bf8f77a30f0da93cc851ea18f75422"
         },
         {
           "alg": "SHA-256",
-          "content": "ff0032c8c845dfc202af993b3ad948011735f996a829c0e230f91c98e46562e6"
+          "content": "5f8b375d915e87f732b4e137557593965b9c2c2b385090899a46040073805dba"
         }
       ]
     },
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-przelewy24-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-przelewy24-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "693f372e1f2a7988e2cf4a87faa4aa952a0f7e82"
+          "content": "29ddabf0a19a99681bcd9ded496fd3ec8aad315f"
         },
         {
           "alg": "SHA-256",
-          "content": "fd0ced713fd82d4c69372ba2fdd036bea062d4b46cd6255e315dd3a5250b8088"
+          "content": "a37fc64b296806378e4156001614d71134d2c7cc30bf6ea5d3e7b0403b721496"
         }
       ]
     },
     {
       "bom-ref": "5681d4ed4a932be8",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/module-przelewy24-default/.github/workflows/syntax-xml.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/module-przelewy24-default/.github/workflows/syntax-xml.yml",
       "hashes": [
         {
           "alg": "SHA-1",

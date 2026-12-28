@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:9609024a-c8e4-41d7-90f5-0fcbfc66b80e",
+  "serialNumber": "urn:uuid:0af6a860-d046-49c9-b45a-06c183d3aa7e",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-27T09:38:58Z",
+    "timestamp": "2026-12-28T10:37:01Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "2879fd61e2106a72",
+      "bom-ref": "b733f4236bd47b76",
       "type": "file",
       "name": "maho-composer-plugin",
       "version": "main",
@@ -338,12 +338,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=6e09cfaeebc11996",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=4f0667efbd821c4a",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -359,23 +359,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -384,12 +384,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=3a94d546b21df290",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=7f3671ee6d98f29c",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -405,23 +405,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -430,12 +430,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=ef3908a9b2c6d1d0",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=f4f5f009de5976c1",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -451,23 +451,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -634,7 +634,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/maho-composer-plugin-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/maho-composer-plugin-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -649,7 +649,7 @@
     {
       "bom-ref": "d422de945bf18b46",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/maho-composer-plugin-default/.github/workflows/composer.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/maho-composer-plugin-default/.github/workflows/composer.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -664,7 +664,7 @@
     {
       "bom-ref": "ca67cce3ff943159",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/maho-composer-plugin-default/.github/workflows/line-endings.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/maho-composer-plugin-default/.github/workflows/line-endings.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -679,60 +679,60 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/maho-composer-plugin-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/maho-composer-plugin-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "ad4b616aff85dfc9ee50c7d974d761712dbfcb0e"
+          "content": "87749c510d6e6f61c0a2c77774d2a02ef69ba43b"
         },
         {
           "alg": "SHA-256",
-          "content": "13752240bceac3c26b28f6c06347a633350e1a0eb986320958bcf52e2ae6ab24"
+          "content": "80b38385f9f10eb4a87bfc03c95068fad7d0354b626f0ac752029d19d845acdb"
         }
       ]
     },
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/maho-composer-plugin-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/maho-composer-plugin-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "fe80815415de6ef30dc7183af4ffe8f7a356a12c"
+          "content": "17b1074770a0434b5b9452c3cb86986c2952281b"
         },
         {
           "alg": "SHA-256",
-          "content": "47f717278d013df9b23f6e34e29b205af5e832dc49d0b315afeb751591d7d3b4"
+          "content": "ecec8a614d9b5c153cf41d58f2f33032333e9846e5c017d6646f3ddeebddceb9"
         }
       ]
     },
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/maho-composer-plugin-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/maho-composer-plugin-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "48920aaa2b65b9952a7b3b832a562842d33f67fe"
+          "content": "52075f0884a07a0694d1aa7c3d12221f92f4fb4a"
         },
         {
           "alg": "SHA-256",
-          "content": "ed4e5cbb6f1a931e272b35c1f7202f0d271d11e01de1877d96c7b633bcff64aa"
+          "content": "89e20aa80e781002dc243de0550d83e9cf51321befb2decf20edabca771352c9"
         }
       ]
     },
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/maho-composer-plugin-default/composer.lock",
+      "name": "/tmp/tmp.fc4aKJO5Jc/maho-composer-plugin-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "6405d28a37cb14c6ba44b35eca5660870de2c005"
+          "content": "8d4189f5cf2093febea9082266706889040454ee"
         },
         {
           "alg": "SHA-256",
-          "content": "30eed38879b8beabc9b266a9066ae445bdb85181f09e554b143b69df46aba2a7"
+          "content": "1143f0e9c05411388e82dc37694cb54e80cceea89602ee084db365cfbd2b030c"
         }
       ]
     }

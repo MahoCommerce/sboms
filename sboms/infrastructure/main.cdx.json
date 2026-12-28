@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:ea39e38f-c894-494f-91c7-ffccece8ba16",
+  "serialNumber": "urn:uuid:dc1ef658-a5aa-4dec-b48e-9fe7512d3fee",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-27T09:38:46Z",
+    "timestamp": "2026-12-28T10:36:47Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "3fb7d6ae5d86f4eb",
+      "bom-ref": "90cabe704b6595f7",
       "type": "file",
       "name": "infrastructure",
       "version": "main",
@@ -244,12 +244,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/actions/create-github-app-token@v3.4.0?package-id=af6bdc6d82d0e7ba",
+      "bom-ref": "pkg:github/actions/create-github-app-token@v3.5.0?package-id=b589f5027f1029ad",
       "type": "library",
       "name": "actions/create-github-app-token",
-      "version": "v3.4.0",
-      "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/actions/create-github-app-token@v3.4.0",
+      "version": "v3.5.0",
+      "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/actions/create-github-app-token@v3.5.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -265,55 +265,55 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -2440,7 +2440,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/infrastructure-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/infrastructure-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2455,37 +2455,37 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/infrastructure-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/infrastructure-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "5a5ae71317bba175a9c667934b98ce01a05b19ce"
+          "content": "87749c510d6e6f61c0a2c77774d2a02ef69ba43b"
         },
         {
           "alg": "SHA-256",
-          "content": "a504faba63f2868049054d7a66f91b3e700c54d7d239d6a1f6a2975a34bd3cde"
+          "content": "80b38385f9f10eb4a87bfc03c95068fad7d0354b626f0ac752029d19d845acdb"
         }
       ]
     },
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/infrastructure-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/infrastructure-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "b958818ebf6ce82ffabd85862886a93a56849331"
+          "content": "8f474992add4454f3e6cebf141e37f1c134fef54"
         },
         {
           "alg": "SHA-256",
-          "content": "0029a7bf45b544dc3f07fce9095095ca6494b0d78efdad26901f595dbdbac13d"
+          "content": "c8272999607b8b37c8e70e155da018a6594c08cdbe0f26ab2fbc9c84511de6d0"
         }
       ]
     },
     {
       "bom-ref": "0460b1143f7fe2c1",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/infrastructure-default/.github/workflows/release-build.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/infrastructure-default/.github/workflows/release-build.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2500,30 +2500,30 @@
     {
       "bom-ref": "cbbb57827f0f16c5",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/infrastructure-default/.github/workflows/sync.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/infrastructure-default/.github/workflows/sync.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "23cea24b90f8b36f1c8dbe5b1575e35bff6514eb"
+          "content": "55957ec2d3366d83809e271f59c8b2328a845f2e"
         },
         {
           "alg": "SHA-256",
-          "content": "72cf7c3adf5c78fd3a19311e5a7aba43e396b65d3e4dcb098161b62f6d59b39a"
+          "content": "907b637a17eae0acdeedfed12abd087acdb65f8a3c1c5214d64c73d10cbd8f31"
         }
       ]
     },
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/infrastructure-default/composer.lock",
+      "name": "/tmp/tmp.fc4aKJO5Jc/infrastructure-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "ad1bc80478526ddf3d81d4a7071d2d150947b2c2"
+          "content": "0a5c221ebb1e782988043301162910ab3544e519"
         },
         {
           "alg": "SHA-256",
-          "content": "f27b2b7d1f0fe16435d08151758308926a3c207a4db8cfd27c855b50de867af3"
+          "content": "54c6f1e74c105f13c748f9c795699ced766d38de36b3474381b2235f1a3df669"
         }
       ]
     }

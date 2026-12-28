@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:50299b6e-af66-4e28-8463-b229a10fbc19",
+  "serialNumber": "urn:uuid:afe5ed19-980d-4a5d-b239-b3ebb1956d00",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-27T09:39:03Z",
+    "timestamp": "2026-12-28T10:37:06Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "3ba601f8f5dd51d0",
+      "bom-ref": "d50a370567e6a8bc",
       "type": "file",
       "name": "maho-phpstan-plugin",
       "version": "main",
@@ -261,7 +261,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/maho-phpstan-plugin-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/maho-phpstan-plugin-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -276,37 +276,37 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/maho-phpstan-plugin-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/maho-phpstan-plugin-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "ad4b616aff85dfc9ee50c7d974d761712dbfcb0e"
+          "content": "b900f8bdbe6e3b9b29f0e100d0881bf40e13f6ac"
         },
         {
           "alg": "SHA-256",
-          "content": "13752240bceac3c26b28f6c06347a633350e1a0eb986320958bcf52e2ae6ab24"
+          "content": "0982dab7c53423fb31b3bb9b77d9dec31f96209af5a31826224d3f490f07cb0f"
         }
       ]
     },
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/maho-phpstan-plugin-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.fc4aKJO5Jc/maho-phpstan-plugin-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "b70e759eb9f7325979c21d689217b3477dcae64b"
+          "content": "0abdac464a70e573ca584b51ce08b5bf3bd3b638"
         },
         {
           "alg": "SHA-256",
-          "content": "b74ea52309af9f1c239747ea55b4cc39a29f0fde5cf1e6a8496edbf6a2f14d38"
+          "content": "9f3b5fef05d17fecb1f67182b78c31f89245bbd33274dfd5364657c0d2fd0c9a"
         }
       ]
     },
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.T5cVbL8Vs5/maho-phpstan-plugin-default/composer.lock",
+      "name": "/tmp/tmp.fc4aKJO5Jc/maho-phpstan-plugin-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
