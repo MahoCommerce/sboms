@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:66b08289-1ca5-45c3-82a1-e7d0b8f10a73",
+  "serialNumber": "urn:uuid:d6aa6b86-991c-415d-b3b2-fda7b41d063a",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-28T10:37:41Z",
+    "timestamp": "2026-12-29T10:15:18Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "0da961bcaedfa244",
+      "bom-ref": "6ee54857a358d619",
       "type": "file",
       "name": "vscode",
       "version": "main",
@@ -835,7 +835,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.fc4aKJO5Jc/vscode-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.H1AY5htbve/vscode-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -850,7 +850,7 @@
     {
       "bom-ref": "7561d461b00ff11d",
       "type": "file",
-      "name": "/tmp/tmp.fc4aKJO5Jc/vscode-default/.github/workflows/ci.yml",
+      "name": "/tmp/tmp.H1AY5htbve/vscode-default/.github/workflows/ci.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -865,7 +865,7 @@
     {
       "bom-ref": "cc210d8a1a5f5704",
       "type": "file",
-      "name": "/tmp/tmp.fc4aKJO5Jc/vscode-default/.github/workflows/release.yml",
+      "name": "/tmp/tmp.H1AY5htbve/vscode-default/.github/workflows/release.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -880,15 +880,15 @@
     {
       "bom-ref": "fd71c2238fc07657",
       "type": "file",
-      "name": "/tmp/tmp.fc4aKJO5Jc/vscode-default/package-lock.json",
+      "name": "/tmp/tmp.H1AY5htbve/vscode-default/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "7c42f6645c2eed98fb8d5778b9017e729539cf7e"
+          "content": "0b62c91c66031e9ead403057155f7e8a5181d3cd"
         },
         {
           "alg": "SHA-256",
-          "content": "347a41ca80363a12fbd1f53fddb9db9d16be688a38d35e71276c7e7744ead599"
+          "content": "65ce44a8775b89e639a84bb5e8c71d635af12ff3398504f12a6bf7b15d64922f"
         }
       ]
     }
