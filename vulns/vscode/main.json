@@ -1,4 +1,20 @@
 {
-  "summary": {},
-  "findings": []
+  "summary": {
+    "Medium": 1
+  },
+  "findings": [
+    {
+      "cve": "CVE-2026-162207",
+      "package": "minimatch",
+      "version": "11.0.10",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "severity": "Medium",
+      "fixed_in": [
+        "11.0.25"
+      ],
+      "sources": [
+        "trivy"
+      ]
+    }
+  ]
 }
