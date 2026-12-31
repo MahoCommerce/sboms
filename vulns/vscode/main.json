@@ -1,6 +1,7 @@
 {
   "summary": {
-    "Medium": 1
+    "Medium": 6,
+    "Low": 4
   },
   "findings": [
     {
@@ -14,6 +15,123 @@
       ],
       "sources": [
         "trivy"
+      ]
+    },
+    {
+      "cve": "CVE-2026-162208",
+      "package": "@isaacs/nonrecursive-glob-match",
+      "version": "1.1.0",
+      "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+      "severity": "Medium",
+      "fixed_in": [
+        "1.1.11"
+      ],
+      "sources": [
+        "trivy"
+      ]
+    },
+    {
+      "cve": "CVE-2026-162208",
+      "package": "minimatch",
+      "version": "11.0.10",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "severity": "Medium",
+      "fixed_in": [
+        "11.0.23"
+      ],
+      "sources": [
+        "trivy"
+      ]
+    },
+    {
+      "cve": "CVE-2026-162209",
+      "package": "minimatch",
+      "version": "11.0.10",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "severity": "Medium",
+      "fixed_in": [
+        "11.0.14"
+      ],
+      "sources": [
+        "trivy"
+      ]
+    },
+    {
+      "cve": "GHSA-p9q2-3w37-w9wr",
+      "package": "minimatch",
+      "version": "11.0.10",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "severity": "Medium",
+      "fixed_in": [
+        "11.0.25"
+      ],
+      "sources": [
+        "grype"
+      ]
+    },
+    {
+      "cve": "GHSA-x3pc-7mcg-p4r2",
+      "package": "minimatch",
+      "version": "11.0.10",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "severity": "Medium",
+      "fixed_in": [
+        "11.0.14"
+      ],
+      "sources": [
+        "grype"
+      ]
+    },
+    {
+      "cve": "CVE-2026-162211",
+      "package": "minimatch",
+      "version": "11.0.10",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "severity": "Low",
+      "fixed_in": [
+        "11.0.12"
+      ],
+      "sources": [
+        "trivy"
+      ]
+    },
+    {
+      "cve": "CVE-2026-162249",
+      "package": "minimatch",
+      "version": "11.0.10",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "severity": "Low",
+      "fixed_in": [
+        "11.0.11"
+      ],
+      "sources": [
+        "trivy"
+      ]
+    },
+    {
+      "cve": "GHSA-2mvf-44v5-7m6v",
+      "package": "minimatch",
+      "version": "11.0.10",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "severity": "Low",
+      "fixed_in": [
+        "11.0.11"
+      ],
+      "sources": [
+        "grype"
+      ]
+    },
+    {
+      "cve": "GHSA-49wm-jrhm-7jr8",
+      "package": "minimatch",
+      "version": "11.0.10",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "severity": "Low",
+      "fixed_in": [
+        "11.0.12"
+      ],
+      "sources": [
+        "grype"
       ]
     }
   ]
