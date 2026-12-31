@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:ee880e8f-0253-4bc9-b49e-cfc440c3d634",
+  "serialNumber": "urn:uuid:1dd53266-b574-403a-9ccc-7a2ca2a26350",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-30T10:05:59Z",
+    "timestamp": "2026-12-31T09:58:18Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "72c8abba24a8fc34",
+      "bom-ref": "cd96c7a26c1f7de0",
       "type": "file",
       "name": "maho",
       "version": "main",
@@ -855,12 +855,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/actions/create-github-app-token@v3.4.0?package-id=93034c95c76e9131",
+      "bom-ref": "pkg:github/actions/create-github-app-token@v3.5.0?package-id=ab952526fc6f38ac",
       "type": "library",
       "name": "actions/create-github-app-token",
-      "version": "v3.4.0",
-      "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/actions/create-github-app-token@v3.4.0",
+      "version": "v3.5.0",
+      "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/actions/create-github-app-token@v3.5.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -876,55 +876,55 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -933,12 +933,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/actions/create-github-app-token@v3.4.0?package-id=9bd0b83a996cb45c",
+      "bom-ref": "pkg:github/actions/create-github-app-token@v3.5.0?package-id=64046e9ebef726b3",
       "type": "library",
       "name": "actions/create-github-app-token",
-      "version": "v3.4.0",
-      "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/actions/create-github-app-token@v3.4.0",
+      "version": "v3.5.0",
+      "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/actions/create-github-app-token@v3.5.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -954,55 +954,55 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -1011,12 +1011,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/actions/create-github-app-token@v3.4.0?package-id=ef7cc3165d311ce1",
+      "bom-ref": "pkg:github/actions/create-github-app-token@v3.5.0?package-id=a22f4478a8670494",
       "type": "library",
       "name": "actions/create-github-app-token",
-      "version": "v3.4.0",
-      "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/actions/create-github-app-token@v3.4.0",
+      "version": "v3.5.0",
+      "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/actions/create-github-app-token@v3.5.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -1032,55 +1032,55 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -1089,12 +1089,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/actions/create-github-app-token@v3.4.0?package-id=a65ea4c7bc68a47d",
+      "bom-ref": "pkg:github/actions/create-github-app-token@v3.5.0?package-id=eea10d705f6a81a1",
       "type": "library",
       "name": "actions/create-github-app-token",
-      "version": "v3.4.0",
-      "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/actions/create-github-app-token@v3.4.0",
+      "version": "v3.5.0",
+      "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/actions/create-github-app-token@v3.5.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -1110,55 +1110,55 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.4.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.5.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -2805,10 +2805,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/intervention/gif@5.0.3?package-id=094b5ff0b8277194",
+      "bom-ref": "pkg:composer/intervention/gif@5.0.5?package-id=26006924e1bbd84b",
       "type": "library",
       "name": "intervention/gif",
-      "version": "5.0.3",
+      "version": "5.0.5",
       "licenses": [
         {
           "license": {
@@ -2816,8 +2816,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:intervention\\/gif:intervention\\/gif:5.0.3:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/intervention/gif@5.0.3",
+      "cpe": "cpe:2.3:a:intervention\\/gif:intervention\\/gif:5.0.5:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/intervention/gif@5.0.5",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -2842,10 +2842,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/intervention/image@4.4.3?package-id=2376603be1fd44f0",
+      "bom-ref": "pkg:composer/intervention/image@4.4.4?package-id=cb9898a809380797",
       "type": "library",
       "name": "intervention/image",
-      "version": "4.4.3",
+      "version": "4.4.4",
       "licenses": [
         {
           "license": {
@@ -2853,8 +2853,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:intervention\\/image:intervention\\/image:4.4.3:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/intervention/image@4.4.3",
+      "cpe": "cpe:2.3:a:intervention\\/image:intervention\\/image:4.4.4:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/intervention/image@4.4.4",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -3513,10 +3513,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/mahocommerce/icons@3.59.0?package-id=cd434c4c40ed66c1",
+      "bom-ref": "pkg:composer/mahocommerce/icons@3.61.0?package-id=60aa32537fdb1873",
       "type": "library",
       "name": "mahocommerce/icons",
-      "version": "3.59.0",
+      "version": "3.61.0",
       "licenses": [
         {
           "license": {
@@ -3524,8 +3524,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:mahocommerce\\/icons:mahocommerce\\/icons:3.59.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/mahocommerce/icons@3.59.0",
+      "cpe": "cpe:2.3:a:mahocommerce\\/icons:mahocommerce\\/icons:3.61.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/mahocommerce/icons@3.61.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -4293,10 +4293,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/php-http/discovery@1.21.0?package-id=e22aa4a5cdc9df3c",
+      "bom-ref": "pkg:composer/php-http/discovery@1.22.0?package-id=a9f65d1362b03aa5",
       "type": "library",
       "name": "php-http/discovery",
-      "version": "1.21.0",
+      "version": "1.22.0",
       "licenses": [
         {
           "license": {
@@ -4304,8 +4304,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:php-http\\/discovery:php-http\\/discovery:1.21.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/php-http/discovery@1.21.0",
+      "cpe": "cpe:2.3:a:php-http\\/discovery:php-http\\/discovery:1.22.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/php-http/discovery@1.22.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -4325,23 +4325,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:php-http\\/discovery:php_http\\/discovery:1.21.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:php-http\\/discovery:php_http\\/discovery:1.22.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:php_http\\/discovery:php-http\\/discovery:1.21.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:php_http\\/discovery:php-http\\/discovery:1.22.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:php_http\\/discovery:php_http\\/discovery:1.21.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:php_http\\/discovery:php_http\\/discovery:1.22.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:php:php-http\\/discovery:1.21.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:php:php-http\\/discovery:1.22.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:php:php_http\\/discovery:1.21.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:php:php_http\\/discovery:1.22.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -4674,10 +4674,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/phpdocumentor/type-resolver@2.1.0?package-id=23bf9398720d71f0",
+      "bom-ref": "pkg:composer/phpdocumentor/type-resolver@2.1.1?package-id=ca94cdec8c2753f3",
       "type": "library",
       "name": "phpdocumentor/type-resolver",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "licenses": [
         {
           "license": {
@@ -4685,8 +4685,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:phpdocumentor\\/type-resolver:phpdocumentor\\/type-resolver:2.1.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/phpdocumentor/type-resolver@2.1.0",
+      "cpe": "cpe:2.3:a:phpdocumentor\\/type-resolver:phpdocumentor\\/type-resolver:2.1.1:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/phpdocumentor/type-resolver@2.1.1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -4706,23 +4706,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:phpdocumentor\\/type-resolver:phpdocumentor\\/type_resolver:2.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:phpdocumentor\\/type-resolver:phpdocumentor\\/type_resolver:2.1.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:phpdocumentor\\/type_resolver:phpdocumentor\\/type-resolver:2.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:phpdocumentor\\/type_resolver:phpdocumentor\\/type-resolver:2.1.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:phpdocumentor\\/type_resolver:phpdocumentor\\/type_resolver:2.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:phpdocumentor\\/type_resolver:phpdocumentor\\/type_resolver:2.1.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:phpdocumentor\\/type:phpdocumentor\\/type-resolver:2.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:phpdocumentor\\/type:phpdocumentor\\/type-resolver:2.1.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:phpdocumentor\\/type:phpdocumentor\\/type_resolver:2.1.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:phpdocumentor\\/type:phpdocumentor\\/type_resolver:2.1.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -5477,12 +5477,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=4d43ecc3c34646c4",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=ae264a98d9b8f859",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -5498,23 +5498,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -5523,12 +5523,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=6e09cfaeebc11996",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=4f0667efbd821c4a",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -5544,23 +5544,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -5569,12 +5569,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=d95dd0fd4f52fb3d",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=be1cb379385f4106",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -5590,23 +5590,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -5615,12 +5615,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=05f7aa24a3c76f0d",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=de974f8d85320795",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -5636,23 +5636,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -5661,12 +5661,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=3a94d546b21df290",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=7f3671ee6d98f29c",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -5682,23 +5682,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -5707,12 +5707,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=92126ac506c6625f",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=171402b9d9241ae6",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -5728,23 +5728,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -5753,12 +5753,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/shivammathur/setup-php@2.40.0?package-id=ef3908a9b2c6d1d0",
+      "bom-ref": "pkg:github/shivammathur/setup-php@2.41.0?package-id=f4f5f009de5976c1",
       "type": "library",
       "name": "shivammathur/setup-php",
-      "version": "2.40.0",
-      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*",
-      "purl": "pkg:github/shivammathur/setup-php@2.40.0",
+      "version": "2.41.0",
+      "cpe": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/shivammathur/setup-php@2.41.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -5774,23 +5774,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup-php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup_php:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup-php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.40.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:shivammathur\\/setup:shivammathur\\/setup_php:2.41.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -5799,10 +5799,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/spomky-labs/otphp@11.6.0?package-id=5f4143af0545b4fd",
+      "bom-ref": "pkg:composer/spomky-labs/otphp@11.6.1?package-id=6a127234b7041456",
       "type": "library",
       "name": "spomky-labs/otphp",
-      "version": "11.6.0",
+      "version": "11.6.1",
       "licenses": [
         {
           "license": {
@@ -5810,8 +5810,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:spomky-labs\\/otphp:spomky-labs\\/otphp:11.6.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/spomky-labs/otphp@11.6.0",
+      "cpe": "cpe:2.3:a:spomky-labs\\/otphp:spomky-labs\\/otphp:11.6.1:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/spomky-labs/otphp@11.6.1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -5831,23 +5831,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:spomky-labs\\/otphp:spomky_labs\\/otphp:11.6.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:spomky-labs\\/otphp:spomky_labs\\/otphp:11.6.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:spomky_labs\\/otphp:spomky-labs\\/otphp:11.6.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:spomky_labs\\/otphp:spomky-labs\\/otphp:11.6.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:spomky_labs\\/otphp:spomky_labs\\/otphp:11.6.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:spomky_labs\\/otphp:spomky_labs\\/otphp:11.6.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:spomky:spomky-labs\\/otphp:11.6.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:spomky:spomky-labs\\/otphp:11.6.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:spomky:spomky_labs\\/otphp:11.6.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:spomky:spomky_labs\\/otphp:11.6.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -6248,10 +6248,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/console@v8.2.2?package-id=cd5890dc7288666d",
+      "bom-ref": "pkg:composer/symfony/console@v8.2.3?package-id=93aab154df110b52",
       "type": "library",
       "name": "symfony/console",
-      "version": "v8.2.2",
+      "version": "v8.2.3",
       "licenses": [
         {
           "license": {
@@ -6259,8 +6259,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/console:symfony\\/console:v8.2.2:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/console@v8.2.2",
+      "cpe": "cpe:2.3:a:symfony\\/console:symfony\\/console:v8.2.3:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/console@v8.2.3",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -6737,10 +6737,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/finder@v8.2.2?package-id=2d40be931382309b",
+      "bom-ref": "pkg:composer/symfony/finder@v8.2.3?package-id=d4b45ae7e9a3beff",
       "type": "library",
       "name": "symfony/finder",
-      "version": "v8.2.2",
+      "version": "v8.2.3",
       "licenses": [
         {
           "license": {
@@ -6748,8 +6748,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/finder:symfony\\/finder:v8.2.2:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/finder@v8.2.2",
+      "cpe": "cpe:2.3:a:symfony\\/finder:symfony\\/finder:v8.2.3:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/finder@v8.2.3",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -7471,10 +7471,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/process@v8.2.2?package-id=08101dcee60a5d54",
+      "bom-ref": "pkg:composer/symfony/process@v8.2.3?package-id=7c6d065df984ce26",
       "type": "library",
       "name": "symfony/process",
-      "version": "v8.2.2",
+      "version": "v8.2.3",
       "licenses": [
         {
           "license": {
@@ -7482,8 +7482,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/process:symfony\\/process:v8.2.2:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/process@v8.2.2",
+      "cpe": "cpe:2.3:a:symfony\\/process:symfony\\/process:v8.2.3:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/process@v8.2.3",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8070,10 +8070,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/string@v8.2.2?package-id=0f6bcc4fd02202f5",
+      "bom-ref": "pkg:composer/symfony/string@v8.2.3?package-id=895d76f0ea639508",
       "type": "library",
       "name": "symfony/string",
-      "version": "v8.2.2",
+      "version": "v8.2.3",
       "licenses": [
         {
           "license": {
@@ -8081,8 +8081,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/string:symfony\\/string:v8.2.2:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/string@v8.2.2",
+      "cpe": "cpe:2.3:a:symfony\\/string:symfony\\/string:v8.2.3:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/string@v8.2.3",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -8785,7 +8785,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8800,22 +8800,22 @@
     {
       "bom-ref": "32613741646b9bd0",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/backport.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/backport.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "b34c40e186cf4c5b006c1b8eb7a18342f355ef43"
+          "content": "b69f4b9edefd1a5085a9037210ded009ab19e080"
         },
         {
           "alg": "SHA-256",
-          "content": "733f3fe8049d216b1476c1fd30b4e79bc166410c72ffb91cfc557c9adc590c67"
+          "content": "fdd17d8e22e0b11acf53d791e7e685f4c7bcdcf0ddaead76b95b17eab6d26d13"
         }
       ]
     },
     {
       "bom-ref": "4260212f7c4181cb",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/check-js-libraries.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/check-js-libraries.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8830,7 +8830,7 @@
     {
       "bom-ref": "5e19ea2e1f9dfee4",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/codeql-analysis.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/codeql-analysis.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8845,7 +8845,7 @@
     {
       "bom-ref": "91737144fffc2b39",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/docs-preview.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/docs-preview.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8860,7 +8860,7 @@
     {
       "bom-ref": "63d1046ff1e32645",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/docs.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/docs.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8875,112 +8875,112 @@
     {
       "bom-ref": "dc9bdc1a84992eac",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/install-with-prefix.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/install-with-prefix.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "51e08839f0a0e6800a437a96e4ca60564576c62c"
+          "content": "59d13d0ec69179c3bb91cb7891ca019adc9ccae3"
         },
         {
           "alg": "SHA-256",
-          "content": "8f4e3052ea9657efbf352236b45d7fa470cf74714fb40eb329b5e902a5ef155e"
+          "content": "1632dfd267ad9c40c0c194d47c823045ecd172112ade467ea83842103ecce7b8"
         }
       ]
     },
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "58b27d9280c56eda20023b1e9f48368150f849ce"
+          "content": "1960552330681755fc5a1566997bcd77f283324c"
         },
         {
           "alg": "SHA-256",
-          "content": "d16cb656d44a0a0288b8208b20c448acc716f86ab4378a877db066573e926e32"
+          "content": "2ed9ba85c8fcfcaad21ea4c0253cd3c29cf7cdf172fbb34ddcfbd2a00bbebedf"
         }
       ]
     },
     {
       "bom-ref": "2b9cd2e1848dea3c",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/merge-on-green.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/merge-on-green.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "d78358adb770c3d11008598c2fd59ff2772ec9c3"
+          "content": "a92622df81e960a5b6143415a8da22a7ff49a827"
         },
         {
           "alg": "SHA-256",
-          "content": "835af3b921b7c85824d1b0f1b2b4119c0db0dbaaf0dc9c81d1c178b8a1b787f1"
+          "content": "b2d0e2be8d2ead1d3a4ab0af450c3137312327ccd6eb77fb5683298a1dfcc372"
         }
       ]
     },
     {
       "bom-ref": "e1e2bba7dd1b17e6",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/pest.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/pest.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "e397e0ee94be0734ff29b19cb74a7a177c8da3e2"
+          "content": "d6088c46e5fb99a4e82a58e2727979a3d2c0c07d"
         },
         {
           "alg": "SHA-256",
-          "content": "7383d34ed99f5c12325efdc5083f34295ca48eec7c1c5f173de25233ab7e449e"
+          "content": "f455cd0cdad50783fc5e7befa352979afa8aa14a2446108facf70f804e2d1694"
         }
       ]
     },
     {
       "bom-ref": "2f9a4ebf9db35197",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/phpdoc.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/phpdoc.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "75cd6472ade3d11cb36365fdd17dded57d8e4829"
+          "content": "6f98ba7762fa767bd5b467ca888649165a2138c9"
         },
         {
           "alg": "SHA-256",
-          "content": "50c9a2a33c8b9159047a28fbfa7e8854b1990435a98f5bd8ad3bf2597c7f59c8"
+          "content": "908ecad0a550a75f9fa799e8d4bf3b130fac073da6a332646f92c34f01ffbc07"
         }
       ]
     },
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "86fd85b691518d46da8bc1dc5f10e54a6da134cf"
+          "content": "7ce64187341f7df0c8ed2499ce34db7e17731866"
         },
         {
           "alg": "SHA-256",
-          "content": "bd32d45f5b61045ea870cb0936100350bb7e4848389726bdcaa95472f44b7cde"
+          "content": "07bbbb2147945491fe6d40ad99fa76b73b63f71f6cb6a5d4810b8c0f3a5bf548"
         }
       ]
     },
     {
       "bom-ref": "f298c210d58e23d6",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/refresh-shards.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/refresh-shards.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "e3761f4556f51366376477f20a9b7c6dee8f3786"
+          "content": "9c34c0ddddcc8c9e123dc370759887594c5239d4"
         },
         {
           "alg": "SHA-256",
-          "content": "8d4e19c14ebabbd31050b04c02cfe843a0923c6c05d40425cd5ed16d0eeb3fd0"
+          "content": "859d5d82f49a74558f6c75872cb01c8ce99409f3a06a4e222e6e607cff0ee11d"
         }
       ]
     },
     {
       "bom-ref": "0460b1143f7fe2c1",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/release-build.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/release-build.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -8995,7 +8995,7 @@
     {
       "bom-ref": "8a94ac50b5062d56",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/security-php.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/security-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9010,52 +9010,52 @@
     {
       "bom-ref": "f3ef676f82c38977",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/storage-remote.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/storage-remote.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "e257d513d254283ba36415ada1a06e3b15b5eb19"
+          "content": "7bb51be4209883ad627ee3da19243df1314216ba"
         },
         {
           "alg": "SHA-256",
-          "content": "0e390d53ba873331d89dc5c8b6d98329613594fd4f9179d32a636c71526d9b10"
+          "content": "b0ae8302cc9b958dce5b3a18d51e035f44edcec33f805326316a5f0562980f07"
         }
       ]
     },
     {
       "bom-ref": "17bee73d399623a9",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/sync-l10n-repo.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/sync-l10n-repo.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "ec15d5d7068513faaffa2fe43022524b5a39d979"
+          "content": "80acc2ef4f938a256fa374778dece4773f092f34"
         },
         {
           "alg": "SHA-256",
-          "content": "52d7c458c435bf768f86fce84f1e848e7f398cca671770e74e3dba660692a9e0"
+          "content": "8b136e878946a8debd9469e25f7a322384e319acd84da36b54de62894c033c8b"
         }
       ]
     },
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "94adbb1f76464ec17420ed437ee98a4b1e40d170"
+          "content": "1b3a372e03010bebbe2149194a8f1f648ed03f68"
         },
         {
           "alg": "SHA-256",
-          "content": "3a95ff305ebfb9f657e5b7ce323a6a15bf37793986e3c6fb3da8455dded3cdff"
+          "content": "9c5bd27f347cf98e527a8094f020adaaa7899846166c02277e527ca49588ab34"
         }
       ]
     },
     {
       "bom-ref": "4c6138ad0b6769b5",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/.github/workflows/update-js-libraries.yml",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/.github/workflows/update-js-libraries.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -9070,30 +9070,30 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/composer.lock",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "98acdd881517d1a8a609d2f393e8ea6fd7267494"
+          "content": "71d4e433f1e5d58ca0c2c072f0f703eec8604e78"
         },
         {
           "alg": "SHA-256",
-          "content": "7a5c5f2ba0c4e9486a746d85b59ee35c1df36c62b6aaa746bf119c3d06ad30b6"
+          "content": "28f3a0744b2718738595b89998d1e119b6249c91e3a4aea86ff47d171de6e25a"
         }
       ]
     },
     {
       "bom-ref": "fd71c2238fc07657",
       "type": "file",
-      "name": "/tmp/tmp.d0MvqFsoZk/maho-default/package-lock.json",
+      "name": "/tmp/tmp.ldSlOsSarN/maho-default/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "064a6f7ec5f7fa6f452e62c4c2f21cc7ff07da6b"
+          "content": "3b277bf26d5f0f2b5ae292d55498dffcbf3ae05c"
         },
         {
           "alg": "SHA-256",
-          "content": "7f984babaa01c9a7ae2905c1ca8df411f3fb7c15554a3c86cc47c489d3aed026"
+          "content": "6c2340a83e9e62c0443aa9f4b5bc07992db9bd675345bc82982089d208f19094"
         }
       ]
     }
