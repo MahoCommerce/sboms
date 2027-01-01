@@ -1,6 +1,6 @@
 {
   "summary": {
-    "Medium": 6,
+    "Medium": 8,
     "Low": 4
   },
   "findings": [
@@ -54,6 +54,32 @@
       ],
       "sources": [
         "trivy"
+      ]
+    },
+    {
+      "cve": "GHSA-69rp-mmxg-f33g",
+      "package": "@isaacs/nonrecursive-glob-match",
+      "version": "1.1.0",
+      "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+      "severity": "Medium",
+      "fixed_in": [
+        "1.1.11"
+      ],
+      "sources": [
+        "grype"
+      ]
+    },
+    {
+      "cve": "GHSA-69rp-mmxg-f33g",
+      "package": "minimatch",
+      "version": "11.0.10",
+      "purl": "pkg:npm/minimatch@11.0.10",
+      "severity": "Medium",
+      "fixed_in": [
+        "11.0.23"
+      ],
+      "sources": [
+        "grype"
       ]
     },
     {

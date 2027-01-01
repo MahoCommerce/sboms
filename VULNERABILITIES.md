@@ -1,6 +1,6 @@
 # Vulnerability Report
 
-_Last updated: 2026-12-31 10:02 UTC_
+_Last updated: 2027-01-01 10:31 UTC_
 
 Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by Grype and Trivy. Only vulnerabilities with an upstream fix available are included. Per-repo JSON with the full finding detail is in [`vulns/`](vulns/).
 
@@ -32,9 +32,9 @@ Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by 
 | `module-taler` | — | — | — | — | — | — |
 | `module-template` | — | — | — | — | — | — |
 | `phpstorm` | — | — | — | — | — | — |
-| `vscode` | — | — | 6 | 4 | — | — |
+| `vscode` | — | — | 8 | 4 | — | — |
 | `zed` | — | — | — | — | — | — |
-| **Total** | — | — | **6** | **4** | — | — |
+| **Total** | — | — | **8** | **4** | — | — |
 
 ## Critical findings
 
