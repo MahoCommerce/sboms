@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:75d01c73-9a62-48b1-bcbe-a5328490867a",
+  "serialNumber": "urn:uuid:0ef48aa4-b706-4971-91b8-ca1885ae548a",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-31T09:58:27Z",
+    "timestamp": "2027-01-01T10:28:21Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "cb70baa30d3f2891",
+      "bom-ref": "054506b19edcb044",
       "type": "file",
       "name": "maho-composer-plugin",
       "version": "main",
@@ -634,7 +634,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.ldSlOsSarN/maho-composer-plugin-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.EUtSzt8mBh/maho-composer-plugin-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -649,7 +649,7 @@
     {
       "bom-ref": "d422de945bf18b46",
       "type": "file",
-      "name": "/tmp/tmp.ldSlOsSarN/maho-composer-plugin-default/.github/workflows/composer.yml",
+      "name": "/tmp/tmp.EUtSzt8mBh/maho-composer-plugin-default/.github/workflows/composer.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -664,7 +664,7 @@
     {
       "bom-ref": "ca67cce3ff943159",
       "type": "file",
-      "name": "/tmp/tmp.ldSlOsSarN/maho-composer-plugin-default/.github/workflows/line-endings.yml",
+      "name": "/tmp/tmp.EUtSzt8mBh/maho-composer-plugin-default/.github/workflows/line-endings.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -679,7 +679,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.ldSlOsSarN/maho-composer-plugin-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.EUtSzt8mBh/maho-composer-plugin-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -694,7 +694,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.ldSlOsSarN/maho-composer-plugin-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.EUtSzt8mBh/maho-composer-plugin-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -709,7 +709,7 @@
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.ldSlOsSarN/maho-composer-plugin-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.EUtSzt8mBh/maho-composer-plugin-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -724,7 +724,7 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.ldSlOsSarN/maho-composer-plugin-default/composer.lock",
+      "name": "/tmp/tmp.EUtSzt8mBh/maho-composer-plugin-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
