@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:966b6c9e-e090-4bed-bcfe-c9864c88270c",
+  "serialNumber": "urn:uuid:0d7ea30c-b6ca-4e14-bb36-ede19b47f78d",
   "version": 1,
   "metadata": {
-    "timestamp": "2027-01-01T10:28:00Z",
+    "timestamp": "2027-01-02T09:44:35Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "5efbcfeb2f0c22f0",
+      "bom-ref": "7d5fd9f455caacd9",
       "type": "file",
       "name": "demo.mahocommerce.com",
       "version": "main",
@@ -78,7 +78,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.EUtSzt8mBh/demo.mahocommerce.com-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.jJNKaRrrhI/demo.mahocommerce.com-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
